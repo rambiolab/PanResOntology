@@ -115,6 +115,46 @@ def find_original_name(gene_instance: Thing, database_name: str) -> Thing:
             if ogname.name == database_name:
                 return og
 
+def iter_database_records(onto, database_name, header_database=None):
+    """Yield each gene's own source records, never globally shared alias headers."""
+    database = onto[database_name]
+    if database is None:
+        raise ValueError(f"Unknown source database: {database_name}")
+    source = header_database or database_name
+    shortnames = {'AMRFinderPlus': 'amrfinderplus', 'ARGANNOT': 'argannot',
+                  'CARD': 'card_amr', 'MegaRes': 'megares', 'MetalRes': 'metalres',
+                  'ResFinderFG': 'functional_amr', 'ResFinder': 'resfinder',
+                  'CsabaPal': 'csabapal'}
+    for gene in sorted(onto.PanGene.instances(), key=lambda value: value.name):
+        if database not in gene.is_from_database:
+            continue
+        headers = sorted({header for header in gene.source_fasta_header
+                          if header.rsplit('|', 1)[-1] == source})
+        if not headers:
+            raise ValueError(f"{gene.name}: no {source} FASTA header")
+        for header in headers:
+            original_name = clean_gene_name(header.rsplit('|', 1)[0], shortnames[source]).strip()
+            original = onto[original_name] if original_name else None
+            if original is None or original not in gene.same_as:
+                # Some historical headers have no parseable alias. Owlready assigns
+                # an automatic name; match the exact own-gene header, not that name.
+                matches = sorted((og for og in gene.same_as
+                                  if header in og.original_fasta_header), key=lambda og: og.name)
+                if not matches:
+                    raise ValueError(f"{gene.name}: source header has no linked original gene")
+                original = matches[0]
+            yield gene, original, header
+
+
+def iter_database_genes(onto, database_name):
+    """Yield all source aliases without repeating aliases with several headers."""
+    seen = set()
+    for gene, original, header in iter_database_records(onto, database_name):
+        if (gene, original) not in seen:
+            seen.add((gene, original))
+            yield gene, original
+
+
 def find_genes_from_database(onto: Ontology, database_name: str) -> dict:    
     """
     Finds genes from a specific database in the ontology
@@ -452,7 +492,7 @@ def original_name_to_pan(onto, gene_name):
 
 # Export PanRes2 tables
 def save_list(lst):
-    return "|".join(x.name for x in lst) if lst else ""
+    return "|".join(sorted({x.name for x in lst})) if lst else ""
 
 def get_resistance_category(gene):
     types = set()

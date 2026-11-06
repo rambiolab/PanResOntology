@@ -6,7 +6,7 @@ import re
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import iter_database_genes
 from targets import gene_target
 
 agg_funcs = {
@@ -48,10 +48,10 @@ def add_resfinder_annotations(file: str, onto: Ontology, logger, db_name: str = 
     failed_mechanism_matches = defaultdict(list)
 
     # Find genes from the specified database in the ontology
-    matched_genes = find_genes_from_database(onto, database_name=db_name)
+    matched_genes = iter_database_genes(onto, database_name=db_name)
 
     # Loop through each matched gene and add annotations
-    for gene, og in matched_genes.items():
+    for gene, og in matched_genes:
         # Match the annotation data based on the gene accession number
         m = resfinder_annotations.loc[resfinder_annotations['Gene_accession no.'] == og.name]
         m = m.groupby('Gene_accession no.').agg(agg_funcs).reset_index()

@@ -4,7 +4,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import iter_database_records
 from targets import gene_target
 
 # Missing acronyms:
@@ -85,12 +85,12 @@ def add_resfinderfg_annotations(file: str, onto: Ontology, logger, db_name: str 
     failed_acronym_matches = defaultdict(list)
     
     # Find genes from the specified database in the ontology
-    matched_genes = find_genes_from_database(onto, database_name=db_name)
+    matched_genes = iter_database_records(onto, database_name=db_name)
     
     # Loop through each matched gene and add annotations
-    for gene, og in matched_genes.items():
+    for gene, og, fasta_header in matched_genes:
         # Extract and clean the fasta header for the current gene
-        fasta_header = og.original_fasta_header[0].replace(f"|{db_name}", "")
+        fasta_header = fasta_header.rsplit("|", 1)[0]
         ab_class_acronym = fasta_header.split('|')[-1]
         ab_class_name = fg2class.get(ab_class_acronym, ab_class_acronym).title()
 

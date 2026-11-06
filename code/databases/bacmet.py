@@ -5,7 +5,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import get_instance, get_or_create_instance, accession_to_pubmed, find_genes_from_database
+from functions import get_instance, get_or_create_instance, accession_to_pubmed, iter_database_records
 from targets import gene_target
 
 agg_funcs = {
@@ -48,12 +48,11 @@ def add_bacmet_annotations(onto: Ontology, mappingfile: str, logger, db_name: st
     db_instance = get_instance(onto=onto, name=db_name)
 
     # Find the genes from the specified database in the ontology
-    matched_genes = find_genes_from_database(onto = onto, database_name = db_name)
+    matched_genes = iter_database_records(onto = onto, database_name = db_name, header_database="MegaRes")
 
     # Loop through matched pan_ genes and original gene names to add the annotations   
     # Matching to the BacMet names is based on the MegaRes gene names
-    for gene, meg_gene in matched_genes.items():
-        meg_header = meg_gene.original_fasta_header[0]
+    for gene, meg_gene, meg_header in matched_genes:
         meg_gene_name = meg_header.split('|')[-2].lower()
 
         # Match the annotation data based on the gene name

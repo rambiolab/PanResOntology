@@ -131,6 +131,16 @@ def createModel(onto):
         range = [str]
         namespace = onto
 
+    class representative_gene(AnnotationProperty):
+        domain = [PanGeneCluster]
+        range = [PanGene]
+        namespace = onto
+
+    class source_fasta_header(AnnotationProperty):
+        domain = [PanGene]
+        range = [str]
+        namespace = onto
+
     class original_fasta_header(AnnotationProperty):
         domain = [OriginalGene] 
         range = [str]

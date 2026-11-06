@@ -6,7 +6,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import iter_database_records
 from targets import gene_target
 
 metal2metal = {
@@ -28,7 +28,7 @@ def add_metalres_annotations(onto: Ontology, logger, db_name: str = 'MetalRes'):
     """
 
     # Find genes from the specified database in the ontology
-    matched_genes = find_genes_from_database(onto, database_name=db_name)
+    matched_genes = iter_database_records(onto, database_name=db_name)
 
     # Compile a regular expression to match metal resistance in fasta headers
     p = re.compile(r"\s(\S+)\sresistance")
@@ -38,10 +38,9 @@ def add_metalres_annotations(onto: Ontology, logger, db_name: str = 'MetalRes'):
     failed_type_matches = defaultdict(list)
 
     # Loop through each matched gene and add annotations
-    for gene, og in matched_genes.items():
+    for gene, og, fasta_header in matched_genes:
 
         # Extract the fasta header for the current gene
-        fasta_header = [fh for fh in og.original_fasta_header if fh.endswith(db_name)][0]
 
         # Match the metal resistance using the regular expression
         m = p.findall(fasta_header)
@@ -56,7 +55,7 @@ def add_metalres_annotations(onto: Ontology, logger, db_name: str = 'MetalRes'):
                     failed_class_matches[metal].append(f"{gene.name} ({og.name})")
         # log if no metal could be found in the fasta header
         else:
-            failed_type_matches[metal].append(f"{gene.name} ({og.name})")
+            failed_type_matches[fasta_header].append(f"{gene.name} ({og.name})")
         
         # Add accession to the gene instances
         accession = og.name.split('_')[-1]

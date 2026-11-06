@@ -5,7 +5,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database, get_instance
+from functions import iter_database_records, get_instance
 from targets import gene_target
 
 megares2class = {
@@ -47,7 +47,7 @@ def add_megares_annotations(onto: Ontology, mappingfile: str, logger, db_name: s
     megares_mappings = pd.read_csv(mappingfile, on_bad_lines='warn', sep=';')
     
     # Find the genes from the specified database in the ontology
-    matched_genes = find_genes_from_database(onto, database_name=db_name)
+    matched_genes = iter_database_records(onto, database_name=db_name)
 
     # Lists for storing failed matches
     failed_class_matches = defaultdict(list)
@@ -57,9 +57,9 @@ def add_megares_annotations(onto: Ontology, mappingfile: str, logger, db_name: s
     p = re.compile(r"_resistance|\sresistance|_|s$")
     
     # Loop through matched pan_ genes and original gene names to add the annotations
-    for gene, og in matched_genes.items():
+    for gene, og, fasta_header in matched_genes:
         # Extract and clean the fasta header for the current gene
-        fasta_header = og.original_fasta_header[0].replace(f"|{db_name}", "")
+        fasta_header = fasta_header.rsplit("|", 1)[0]
         split_fasta_header = fasta_header.split('|')
 
         resistance_classes = split_fasta_header[2]

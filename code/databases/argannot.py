@@ -4,7 +4,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import iter_database_records
 from targets import gene_target
 
 acr2class = {
@@ -36,7 +36,7 @@ def add_argannot_annotations(onto: Ontology, logger, db_name: str = 'ARGANNOT'):
     """
 
     # Find genes from the specified database in the ontology
-    matched_genes = find_genes_from_database(onto, database_name=db_name)
+    matched_genes = iter_database_records(onto, database_name=db_name)
 
     # Lists for storing failed matches
     failed_regex_matches = list()
@@ -46,9 +46,8 @@ def add_argannot_annotations(onto: Ontology, logger, db_name: str = 'ARGANNOT'):
     p = re.compile(r"\|\((\w{3,4})\)")
 
     # Loop through matched pan_ genes and original gene names to add the annotations
-    for gene, og in matched_genes.items():
+    for gene, og, fasta_header in matched_genes:
         # Extract the fasta header for the current gene
-        fasta_header = [fh for fh in og.original_fasta_header if db_name in fh][0]
         
         # Match the class acronym using the regular expression
         m = p.findall(fasta_header)

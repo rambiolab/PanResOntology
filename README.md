@@ -1,7 +1,7 @@
 # PanRes2 Ontology
 This GitHub repository contains the "ontologisation" of the annotations for the genes and proteins part of the PanRes2 collection. 
 
-**The OWL file can be found in the [ontology](/ontology/) folder: [panres_v2.owl](/ontology/panres_v2.owl)**
+**The OWL file can be found in the [ontology](/ontology/) folder: [panres_v2.2.owl](/ontology/panres_v2.2.owl)**
 
 ## Working With the Ontology
 There are a few examples of querying the PanRes ontology in the [notebooks folder](/notebooks), specifically the Jupyter Notebook [Queries.ipynb](/notebooks/Queries.ipynb).
@@ -21,12 +21,32 @@ numpy==1.24.3
 
 ```
 
-### Execute
-then run the script:
+### Generate v2.2
+
+From the repository root, run:
+
+```bash
+python code/PanResOntology.py --release-inputs data/v2.2 --output ontology/panres_v2.2.owl
 ```
-python code/PanResOntology.py
-```
-which will produce the OWL file [panres_v2.owl](/ontology/panres_v2.owl).
+
+The script loads the versioned gene annotations, discarded-gene list, exact
+reverse-complement replacement mapping, gene-cluster assignments and filtered
+proteins from [data/v2.2](data/v2.2/README.md). It also uses the existing target,
+source-database annotation and protein/structure clustering files in `data/`.
+Ambiguous sequences are retained unless they are exact reverse-complement
+duplicates.
+
+The build runs the Java reasoner and writes these files:
+
+- `ontology/panres_v2.2.owl`
+- `ontology/PanGenes.tsv`
+- `ontology/PanProteins.tsv`
+- `ontology/PanStructures.tsv`
+
+A Java runtime must be available on `PATH` in addition to the Python dependencies.
+The inputs and output path above are the defaults, so `python code/PanResOntology.py`
+also generates v2.2. The script does not copy outputs to a Zenodo release folder.
+For an import-only build without Java reasoning, explicitly add `--skip-reasoner`.
 
 ## PanRes API Reference
 The module in [model.py](/code/model.py) defines the ontology schema for the PanRes database using `owlready2`. It includes classes for various types of resistance genes, databases, and resistance types, as well as functional properties to describe relationships and attributes.

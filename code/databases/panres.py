@@ -3,6 +3,7 @@ from owlready2 import *
 import subprocess
 from loguru import logger
 from collections import defaultdict
+from release_inputs import add_gene_clusters
 
 import sys
 sys.path.append('..')
@@ -65,7 +66,7 @@ def discarded_structure_clusters(discarded_list: str, onto: Ontology):
 
     return discarded
 
-def add_panres_genes(file: str, uc_file: str, onto: Ontology, discarded: str, logger = logger):
+def add_panres_genes(file: str, uc_file: str, onto: Ontology, discarded: str, logger = logger, assignments_file=None, representatives_file=None):
     """Add PanRes genes to the ontology
 
     Parameters
@@ -147,6 +148,10 @@ def add_panres_genes(file: str, uc_file: str, onto: Ontology, discarded: str, lo
             # Clean and format the fasta header
             fasta_header = row['fa_header'].replace("~~~", "|").replace("'", "")
             gene_name = clean_gene_name(fasta_header, database_shortname.lower()).strip()
+            source_header = fasta_header.strip() + '|' + database_name
+            if source_header not in new_gene.source_fasta_header:
+                new_gene.source_fasta_header.append(source_header)
+
 
             # Add the cleaned gene name as an individual of the class OriginalGene
             original_gene_instance = onto.OriginalGene(gene_name)
@@ -160,6 +165,13 @@ def add_panres_genes(file: str, uc_file: str, onto: Ontology, discarded: str, lo
     
     # logger.info(f"Adding {len(genes)} PanRes genes to the ontology.")
     logger.success(f"Added PanRes genes (n={len(genes)}) to the ontology.")
+
+    if assignments_file is not None:
+        if representatives_file is None:
+            raise ValueError("representatives_file is required with assignments_file")
+        count = add_gene_clusters(onto, assignments_file, representatives_file, set(discarded_genes_list))
+        logger.success(f"Added {count} PanGeneCluster instances from explicit release assignments.")
+        return
 
     clusters = defaultdict(list)
     representatives = {}
@@ -240,12 +252,27 @@ def add_panres_proteins(file: str, clstrs: str, struct_clstrs: str, onto: Ontolo
     # }
     # print(protein2name)
 
-    # Get protein sequence lengths
-    p = subprocess.run(f"seqkit faidx {file}",  shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    with open(file + '.fai', 'r') as f:
-        # Read the fasta index file and extract protein names and lengths
-        protein_lengths = {l.split()[0].split('_v1')[0]: int(l.split()[1]) for l in f.readlines() if l}
-    
+    # Parse FASTA directly: no shell invocation or .fai side effects.
+    # Accept historical pan_123_v... and released PAN123 identifiers.
+    protein_lengths = {}
+    current = None
+    with open(file) as handle:
+        for line in handle:
+            line = line.strip()
+            if line.startswith('>'):
+                label = line[1:].split()[0].split('_v')[0]
+                match = re.fullmatch(r'(?:pan_|PAN)(\d+)', label)
+                if match is None:
+                    raise ValueError(f"Unexpected protein FASTA identifier: {label}")
+                current = f"pan_{match.group(1)}"
+                if current in protein_lengths:
+                    raise ValueError(f"Duplicate protein FASTA identifier: {current}")
+                protein_lengths[current] = 0
+            elif line:
+                if current is None:
+                    raise ValueError("Protein FASTA sequence before its header")
+                protein_lengths[current] += len(line)
+
     # Loop through the protein names and add to the ontology
     for pan_name, protein_length in protein_lengths.items():
         protein_name = pan_name.replace('_', '').upper()
@@ -296,8 +323,11 @@ def add_panres_proteins(file: str, clstrs: str, struct_clstrs: str, onto: Ontolo
         cl = cl.replace('pan_', 'PANCL')
         cluster_protein_instance = get_or_create_instance(onto = onto, cls = onto.PanProteinCluster, name=cl.replace('pan', 'Pan'))
         
-        # Add how many members the cluster has
-        cluster_protein_instance.has_members.append(str(len(cl_members)))
+        # Count only proteins present in the release FASTA. Keep original cluster IDs.
+        active_members = [mem for mem in cl_members if mem in protein_lengths]
+        if cl.replace('PANCL', 'pan_') not in protein_lengths:
+            raise ValueError(f'Release removes protein cluster representative {cl}')
+        cluster_protein_instance.has_members.append(str(len(active_members)))
 
         # Link each protein member to its cluster representative
         for cl_member in cl_members:
@@ -450,6 +480,9 @@ def add_panres_ecoli_homologs(onto: Ontology, infile: str, logger):
 
             # Retrieve protein instance
             protein_inst = get_instance(onto, protein_name)
+            if protein_inst is None:
+                missing += 1
+                continue
             protein_inst.is_ecoli_homolog.append(is_homolog)
             added += 1
 

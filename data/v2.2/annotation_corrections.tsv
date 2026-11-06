@@ -1,0 +1,3 @@
+gene	field	removed_label	reason	evidence
+pan_4043	AntibioticResistanceClass	Disinfecting_Agents_And_Antiseptics	Remove annotation leaked from a different norA source record	Own CARD record is ARO:3004667 (Saur_norA), whose local CARD drug class is fluoroquinolone antibiotic only; ARO:3000391 belongs to pan_6695 and includes the disinfectant class.
+pan_3101	AntibioticResistancePhenotype	+	Remove a DNA strand marker incorrectly interpreted as a resistance phenotype	Own CARD R39 header contains + as strand; own MegaRes header contains betalactams as resistance class. Source-specific parsing never treats the CARD strand column as the MegaRes class column.

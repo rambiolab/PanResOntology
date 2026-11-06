@@ -5,7 +5,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import iter_database_records
 from targets import gene_target
 
 agg_funcs = {
@@ -37,17 +37,16 @@ def add_amrfinderplus_annotations(file: str, onto: Ontology, logger, db_name: st
     amrfinderplus_anno[string_columns] = amrfinderplus_anno[string_columns].replace('nan', np.nan).fillna('')
 
     # Find the genes from the specified database in the ontology
-    matched_genes = find_genes_from_database(onto, database_name=db_name)
+    matched_genes = iter_database_records(onto, database_name=db_name)
 
     # Lists for storing failed matches (for logging purposes)
     failed_matches = []
     failed_ab_matches = defaultdict(list)
 
     # Loop through matched pan_ genes and original gene names to add the annotations
-    for gene, og in matched_genes.items():
+    for gene, og, fasta_header in matched_genes:
 
         # Extract the fasta header for the current gene
-        fasta_header = [fh for fh in og.original_fasta_header if db_name in fh][0]
 
         # Match the annotation data based on the refseq protein accession
         m = amrfinderplus_anno.loc[amrfinderplus_anno["refseq_protein_accession"] == fasta_header.split('|')[1]]
