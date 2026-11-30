@@ -1,3 +1,4 @@
+from collections import defaultdict
 import subprocess
 from owlready2 import *
 import pandas as pd
@@ -92,6 +93,18 @@ def get_or_create_subclass(onto: Ontology, parent_cls: Thing, subclass_name: str
     
     return subclass_instance
 
+
+
+# Each PanGene's own FASTA headers per database, filled when the genes are added (databases/panres.py).
+# Original gene names can be shared by several PanGenes (MegaRes names genes by group, e.g. "OXA" for 1,048
+# genes), so the headers on one OriginalGene mix the records of different PanGenes. The database modules read
+# a gene's annotations from its own headers, all of them, in sorted order (same result on every build).
+GENE_HEADERS = defaultdict(list)
+
+
+def own_headers(gene, database_name: str) -> list:
+    """The FASTA headers (with the '|<database>' suffix) of the records of this PanGene in a database."""
+    return sorted(set(GENE_HEADERS[(gene.name, database_name)]))
 
 def find_original_name(gene_instance: Thing, database_name: str) -> Thing:
     """
@@ -452,7 +465,8 @@ def original_name_to_pan(onto, gene_name):
 
 # Export PanRes2 tables
 def save_list(lst):
-    return "|".join(x.name for x in lst) if lst else ""
+    """Labels of a property, each once and sorted (a label can be added by several database records)."""
+    return "|".join(sorted({x.name for x in lst})) if lst else ""
 
 def get_resistance_category(gene):
     types = set()
@@ -492,12 +506,14 @@ def export_panres2_tables(onto, outdir="."):
 
         rows.append({
             "PanGene": g.name,
+            "display_name": g.display_name[0] if g.display_name else "",
             "has_length": g.has_length[0] if g.has_length else "",
             "member_of_PanGeneCluster": save_list(gene_clusters),
 
             "is_from_database": save_list(g.is_from_database),
             "same_as_OriginalGene": save_list(g.same_as),
             "is_discarded": 1 if any(g.is_discarded) else 0,
+            "discard_reason": "|".join(g.discard_reason) if any(g.is_discarded) else "",
 
             "AntibioticResistanceMechanism": save_list(g.has_mechanism_of_resistance),
             "AntibioticResistanceClass": save_list(g.has_resistance_class),

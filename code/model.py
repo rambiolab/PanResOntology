@@ -158,6 +158,24 @@ def createModel(onto):
         ])]
         namespace = onto
 
+    class discard_reason(AnnotationProperty):
+        """Why a gene or structure was discarded from PanRes, e.g. no_start_codon or low_confidence_structure."""
+        domain = [Or([DiscardedPanGene, DiscardedPanStructure])]
+        range = [str]
+        namespace = onto
+
+    class discard_details(AnnotationProperty):
+        """Free-text detail of the discard, e.g. which gene a reverse-complement duplicate was merged into."""
+        domain = [Or([DiscardedPanGene, DiscardedPanStructure])]
+        range = [str]
+        namespace = onto
+
+    class display_name(AnnotationProperty):
+        """Human-readable label of a gene, from its own source records (e.g. blaOXA-347); pan_<n> if none."""
+        domain = [PanGene]
+        range = [str]
+        namespace = onto
+
     has_pan_name.inverse_property = same_as
     class gene_alt_name(OriginalGene >> str): 
         namespace = onto

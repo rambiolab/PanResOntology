@@ -5,7 +5,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import get_instance, get_or_create_instance, accession_to_pubmed, find_genes_from_database
+from functions import own_headers, get_instance, get_or_create_instance, accession_to_pubmed, find_genes_from_database
 from targets import gene_target
 
 agg_funcs = {
@@ -53,53 +53,53 @@ def add_bacmet_annotations(onto: Ontology, mappingfile: str, logger, db_name: st
     # Loop through matched pan_ genes and original gene names to add the annotations   
     # Matching to the BacMet names is based on the MegaRes gene names
     for gene, meg_gene in matched_genes.items():
-        meg_header = meg_gene.original_fasta_header[0]
-        meg_gene_name = meg_header.split('|')[-2].lower()
+        for meg_header in own_headers(gene, 'MegaRes'):   # BacMet genes come through MegaRes
+            meg_gene_name = meg_header.split('|')[-2].lower()
 
-        # Match the annotation data based on the gene name
-        m = exp_annotations.loc[
-            (exp_annotations['gene_name'] == meg_gene_name)
-        ].groupby(['Gene_name']).agg(agg_funcs).reset_index()
+            # Match the annotation data based on the gene name
+            m = exp_annotations.loc[
+                (exp_annotations['gene_name'] == meg_gene_name)
+            ].groupby(['Gene_name']).agg(agg_funcs).reset_index()
 
-        # Only allowing for one match
-        if m.shape[0] == 1:
-            # Find compounds and original gene names
-            compounds = m['Compound'].item()
-            original_name = m['Gene_name'].item()
+            # Only allowing for one match
+            if m.shape[0] == 1:
+                # Find compounds and original gene names
+                compounds = m['Compound'].item()
+                original_name = m['Gene_name'].item()
 
-            # Create or get the original gene name instance
-            og = get_or_create_instance(onto = onto, cls=onto.OriginalGene, name=original_name)
+                # Create or get the original gene name instance
+                og = get_or_create_instance(onto = onto, cls=onto.OriginalGene, name=original_name)
 
-            # Annotate where the original gene is from
-            og.is_from_database.append(db_instance)
-            gene.equivalent_to.append(og)
+                # Annotate where the original gene is from
+                og.is_from_database.append(db_instance)
+                gene.equivalent_to.append(og)
 
-            # Set metal resistance annotations
-            for compound in set(compounds.split(',')):
-                # test if its a class or an actual compound
-                if 'class' in compound:
-                    m_compound = p_class.findall(compound.strip())
-                else:
-                    m_compound = p.findall(compound.strip())
+                # Set metal resistance annotations
+                for compound in set(compounds.split(',')):
+                    # test if its a class or an actual compound
+                    if 'class' in compound:
+                        m_compound = p_class.findall(compound.strip())
+                    else:
+                        m_compound = p.findall(compound.strip())
                 
-                # Check if match is found and get it
-                if len(m_compound) > 0:
-                    c = m_compound[0][0]
+                    # Check if match is found and get it
+                    if len(m_compound) > 0:
+                        c = m_compound[0][0]
 
-                    # add the annotation and if it fails, log it
-                    if not gene_target(gene=gene, og=og, target=c, onto=onto, db_name=db_name):
-                        failed_type_matches[c].append(f"{gene.name} ({og.name})")
-                    if len(m_compound[0]) > 3:
-                        cc = m_compound[0][4]
-                        if not gene_target(gene=gene, og=og, target=cc, onto=onto, db_name=db_name):
-                            failed_class_matches[cc].append(f"{gene.name} ({og.name})")
+                        # add the annotation and if it fails, log it
+                        if not gene_target(gene=gene, og=og, target=c, onto=onto, db_name=db_name):
+                            failed_type_matches[c].append(f"{gene.name} ({og.name})")
+                        if len(m_compound[0]) > 3:
+                            cc = m_compound[0][4]
+                            if not gene_target(gene=gene, og=og, target=cc, onto=onto, db_name=db_name):
+                                failed_class_matches[cc].append(f"{gene.name} ({og.name})")
             
-            # Add gene accession numbers
-            for accession in m['Accession'].item().split(','):
-                gene.accession.append(accession)
-                og.accession.append(accession)
-        else:
-            failed_matches.append(gene.name)
+                # Add gene accession numbers
+                for accession in m['Accession'].item().split(','):
+                    gene.accession.append(accession)
+                    og.accession.append(accession)
+            else:
+                failed_matches.append(gene.name)
     
     # Output logging messages for any failed matches
     if len(failed_matches) > 0:

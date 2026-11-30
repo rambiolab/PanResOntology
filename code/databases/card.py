@@ -6,7 +6,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import own_headers, find_genes_from_database
 from targets import gene_target
 
 agg_funcs = {
@@ -51,50 +51,50 @@ def add_card_annotations(file: str, onto: Ontology, logger, db_name: str = 'CARD
     for gene, og in matched_genes.items():
 
         # Extract the fasta header and extract ARO number
-        fasta_header = og.original_fasta_header[0]
-        regex_match = p.findall(fasta_header)
+        for fasta_header in own_headers(gene, db_name):
+            regex_match = p.findall(fasta_header)
 
-        # check if there was a match
-        if regex_match:
-            # Match the annotation data based on the ARO number
-            aro_number = regex_match[0]
-            m = card_annotations.loc[card_annotations["ARO Accession"] == aro_number]
+            # check if there was a match
+            if regex_match:
+                # Match the annotation data based on the ARO number
+                aro_number = regex_match[0]
+                m = card_annotations.loc[card_annotations["ARO Accession"] == aro_number]
             
-            if m.shape[0] == 0:
-                # Log if no matches were found
-                failed_matches.append(f"{gene.name} ({og.name}, {aro_number})")
-                continue
+                if m.shape[0] == 0:
+                    # Log if no matches were found
+                    failed_matches.append(f"{gene.name} ({og.name}, {aro_number})")
+                    continue
             
-            # Aggregate the metadata
-            m = m.groupby("ARO Accession").agg(agg_funcs).reset_index()
+                # Aggregate the metadata
+                m = m.groupby("ARO Accession").agg(agg_funcs).reset_index()
 
-            # Extract the phenotypes and clean them
-            phenotypes = m['Drug Class'].item().replace('-like', '').split(';')
+                # Extract the phenotypes and clean them
+                phenotypes = m['Drug Class'].item().replace('-like', '').split(';')
             
-            # Loop through phenotypes and add them to the ontology
-            for phenotype in phenotypes:
-                phenotype = phenotype.strip().replace(' antibiotic', '').title()
-                success_match = gene_target(gene, og, target=phenotype, onto=onto, db_name=db_name)
-                if not success_match:
-                    failed_phenotype_matches[phenotype].append(f"{gene.name} ({og.name})")
+                # Loop through phenotypes and add them to the ontology
+                for phenotype in phenotypes:
+                    phenotype = phenotype.strip().replace(' antibiotic', '').title()
+                    success_match = gene_target(gene, og, target=phenotype, onto=onto, db_name=db_name)
+                    if not success_match:
+                        failed_phenotype_matches[phenotype].append(f"{gene.name} ({og.name})")
             
-            # Extract mechanism and clean them
-            mechanisms = m['Resistance Mechanism'].item().split(';')
-            for mechanism in mechanisms:
-                mechanism = mechanism.strip().title()
-                success_match = gene_target(gene, og, target=mechanism, onto=onto, db_name=db_name)
-                if not success_match:
-                    failed_mechanism_matches[mechanism].append(f"{gene.name} ({og.name})")
+                # Extract mechanism and clean them
+                mechanisms = m['Resistance Mechanism'].item().split(';')
+                for mechanism in mechanisms:
+                    mechanism = mechanism.strip().title()
+                    success_match = gene_target(gene, og, target=mechanism, onto=onto, db_name=db_name)
+                    if not success_match:
+                        failed_mechanism_matches[mechanism].append(f"{gene.name} ({og.name})")
 
-            # Add DNA accession number to the pan_ gene and the original gene name
-            dna_accessions = m['DNA Accession'].item().split(';')
-            for dna_acc in dna_accessions:
-                gene.accession.append(dna_acc)
-                og.accession.append(dna_acc)
+                # Add DNA accession number to the pan_ gene and the original gene name
+                dna_accessions = m['DNA Accession'].item().split(';')
+                for dna_acc in dna_accessions:
+                    gene.accession.append(dna_acc)
+                    og.accession.append(dna_acc)
 
-            # Add link to CARD information
-            card_url=f"https://card.mcmaster.ca/ontology/{m['CVTERM ID'].item()}"
-            gene.card_link.append(card_url)
+                # Add link to CARD information
+                card_url=f"https://card.mcmaster.ca/ontology/{m['CVTERM ID'].item()}"
+                gene.card_link.append(card_url)
     
     # Output logging messages for any failed matches
     if len(failed_matches) > 0:

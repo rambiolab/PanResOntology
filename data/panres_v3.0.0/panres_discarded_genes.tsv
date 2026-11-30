@@ -1,0 +1,1243 @@
+pan_gene	step	reason	details	merged_into
+pan_5838	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_4547	pan_4547
+pan_6327	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_5957	pan_5957
+pan_7588	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_2882	pan_2882
+pan_8306	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_7711	pan_7711
+pan_8338	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_401	pan_401
+pan_8493	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_6270	pan_6270
+pan_8494	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_6743	pan_6743
+pan_8637	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_13031	pan_13031
+pan_8640	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_5498	pan_5498
+pan_9432	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_5519	pan_5519
+pan_9483	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_6786	pan_6786
+pan_9890	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_4475	pan_4475
+pan_10620	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_8334	pan_8334
+pan_10621	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_5340	pan_5340
+pan_10665	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_1852	pan_1852
+pan_11434	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_6363	pan_6363
+pan_11443	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_2957	pan_2957
+pan_11788	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_5716	pan_5716
+pan_12191	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_2052	pan_2052
+pan_12394	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_4341	pan_4341
+pan_12399	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_4154	pan_4154
+pan_12452	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_2097	pan_2097
+pan_12548	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_6130	pan_6130
+pan_12675	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_3646	pan_3646
+pan_12706	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_2294	pan_2294
+pan_13004	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_12701	pan_12701
+pan_13029	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_12273	pan_12273
+pan_13058	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_5302	pan_5302
+pan_13088	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_13028	pan_13028
+pan_13092	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_8401	pan_8401
+pan_13114	remove_rc_duplicates	exact_reverse_complement	exact reverse complement of pan_2739	pan_2739
+pan_5347	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5352	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5392	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5486	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5722	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5725	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5727	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5749	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5753	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5756	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5860	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6303	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6320	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6329	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6578	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6603	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6650	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6656	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6722	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_6727	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7058	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7115	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7285	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7624	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7697	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7701	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7704	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7705	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7709	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7713	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7715	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7720	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7739	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7740	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7747	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7748	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7750	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7752	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7753	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7754	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7755	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7756	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7757	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7764	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7767	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7768	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7769	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7772	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7773	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7777	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7778	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7779	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7783	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7784	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7787	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7789	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7790	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7792	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7793	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7797	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7798	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7800	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7804	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7806	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7809	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7812	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7817	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7820	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7826	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7830	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7831	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7833	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7836	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7855	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7869	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7873	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7876	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7877	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7886	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7891	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7893	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7903	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7905	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7914	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_7995	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8029	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8083	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8084	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8085	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8086	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8089	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8092	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8093	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8097	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8098	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8100	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8105	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8108	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8109	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8113	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8114	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8115	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8116	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8117	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8122	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8123	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8124	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8127	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8130	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8131	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8133	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8134	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8348	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8351	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8356	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8363	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8366	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8370	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8375	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8377	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8378	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8380	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8382	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8385	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8386	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8388	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8389	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8390	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8391	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8394	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8397	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8398	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8399	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8426	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8427	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8428	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8429	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8430	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8431	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8439	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8440	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8891	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8927	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8929	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8933	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8934	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8936	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8939	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8943	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8944	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8946	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8956	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8961	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8963	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8964	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8965	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8966	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8968	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8969	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8970	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8971	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8973	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8974	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8975	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8977	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8978	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_8979	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9195	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9196	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9199	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9205	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9211	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9213	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9214	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9218	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9219	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9220	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9224	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9225	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9226	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9227	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9233	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9234	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9238	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9239	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9241	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9244	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9247	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9252	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9253	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9254	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9255	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9257	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9271	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9274	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9275	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9276	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9277	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9280	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9281	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9284	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9287	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9289	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9294	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_9295	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10081	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10674	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10677	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10681	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10682	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10687	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10688	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10697	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10698	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10700	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10703	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10704	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10706	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10708	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10713	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10714	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10725	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10726	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10729	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10730	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10732	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10733	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10736	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10737	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10738	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10743	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10744	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10746	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10747	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10749	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10750	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10753	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10754	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10755	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10760	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10764	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10765	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10766	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10772	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10774	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10776	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10778	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10781	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10786	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10787	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10789	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10790	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10792	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10794	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10795	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10799	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10800	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10803	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10804	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_10809	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11094	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11095	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11098	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11116	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11117	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11120	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11123	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11124	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11131	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11136	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11139	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11141	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11144	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11148	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11238	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11240	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11242	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11243	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11245	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11248	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11250	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11251	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11287	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11291	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11295	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11298	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11303	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11305	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11307	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11312	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11315	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11317	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11320	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11324	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11326	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11328	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11329	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11334	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11336	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11345	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11353	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11400	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11494	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11495	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11496	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11498	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11503	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11505	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11511	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11516	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11517	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11519	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11520	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11521	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11522	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11523	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11525	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11526	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11529	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11530	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11531	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11532	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11533	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11535	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11536	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11537	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11538	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11540	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11541	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11542	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11545	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11546	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11549	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11551	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11552	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11556	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11560	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11562	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11566	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11568	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11569	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11572	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11573	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11575	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11580	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11583	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11588	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11590	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11591	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11592	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11594	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11596	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11597	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11600	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11603	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11604	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11605	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11606	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11607	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11609	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11611	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11616	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11622	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11623	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11900	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11902	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11903	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11904	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11905	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11907	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11908	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11914	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11915	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11918	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11921	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11922	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11923	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11925	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11926	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11927	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11928	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11930	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11932	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11970	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11974	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11977	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11978	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11981	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11983	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11986	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_11990	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12000	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12002	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12004	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12005	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12007	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12008	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12010	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12011	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12013	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12014	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12018	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12023	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12027	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12029	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12035	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12342	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12345	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12347	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12348	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12350	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12356	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12357	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12361	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12362	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12367	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12373	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_12375	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13126	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13129	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13130	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13136	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13137	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13142	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13152	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13161	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13164	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13169	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13170	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13178	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13179	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13181	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13183	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13184	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13185	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13187	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13190	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13877	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13879	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13880	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13882	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13883	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13886	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13896	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13897	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13899	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13900	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13904	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13905	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13906	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13910	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13913	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13914	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13915	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13916	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13917	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13919	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13923	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13925	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13927	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13928	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13929	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13930	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13935	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13936	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13937	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13938	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_13942	remove_unpublished_csabapal	not_in_source_publication	CsabaPal ORF not in the final ORF set of Daruka et al. 2025 (Supplementary Data 2)	
+pan_5294	remove_curated_genes	frameshift	Stored sequence has indels; the full-length translation is not the real protein. The correct gene is pan_1942.	
+pan_6338	remove_curated_genes	frameshift	Frameshift in the source record itself (GenBank U97042.1 / AAB58160.1, used by CARD for CeoA). PanRes has no correct CeoA.	
+pan_7731	remove_curated_genes	frameshift	Fragment of a longer gene with indels; the frame-1 protein is not real. The longer genes pan_3161 and pan_4119 are in PanRes.	
+pan_7896	remove_curated_genes	frameshift	Copy of pan_13931 with a 1-base indel; the real protein is in another frame.	
+pan_12120	remove_curated_genes	frameshift	Copy of pan_10110 with a 2-base indel. The correct gene is pan_10110.	
+pan_1451	translate_to_proteins	no_stop_codon	Final codon 'TTT' is not a stop codon	
+pan_1452	translate_to_proteins	no_start_codon	First codon 'AAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_1466	translate_to_proteins	no_stop_codon	Final codon 'CTG' is not a stop codon	
+pan_1468	translate_to_proteins	no_start_codon	First codon 'TTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_1481	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_1497	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_1504	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_1520	translate_to_proteins	no_start_codon	First codon 'AAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_1606	translate_to_proteins	no_start_codon	First codon 'AAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_1609	translate_to_proteins	no_stop_codon	Final codon 'TGG' is not a stop codon	
+pan_1634	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_1641	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_1647	translate_to_proteins	no_stop_codon	Final codon 'TTA' is not a stop codon	
+pan_1656	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_1686	translate_to_proteins	no_stop_codon	Final codon 'CTT' is not a stop codon	
+pan_1820	translate_to_proteins	no_stop_codon	Final codon 'TGG' is not a stop codon	
+pan_1829	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_1836	translate_to_proteins	no_stop_codon	Final codon 'TTA' is not a stop codon	
+pan_1909	translate_to_proteins	no_start_codon	First codon 'AAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_1910	translate_to_proteins	no_stop_codon	Final codon 'TTT' is not a stop codon	
+pan_1913	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_1917	translate_to_proteins	no_stop_codon	Final codon 'ACG' is not a stop codon	
+pan_2018	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_2020	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_2024	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_2025	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_2046	translate_to_proteins	no_stop_codon	Final codon 'AAG' is not a stop codon	
+pan_2047	translate_to_proteins	no_stop_codon	Final codon 'TTA' is not a stop codon	
+pan_2048	translate_to_proteins	no_start_codon	First codon 'ACC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_2115	translate_to_proteins	no_start_codon	First codon 'AAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_2118	translate_to_proteins	no_start_codon	First codon 'AAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_2426	translate_to_proteins	no_stop_codon	Final codon 'TTA' is not a stop codon	
+pan_2440	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_2453	translate_to_proteins	no_start_codon	First codon 'TTA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_2533	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_2534	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_2545	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_2653	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_2700	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_2740	translate_to_proteins	no_stop_codon	Final codon 'TGG' is not a stop codon	
+pan_2741	translate_to_proteins	no_stop_codon	Final codon 'GAG' is not a stop codon	
+pan_2742	translate_to_proteins	no_stop_codon	Final codon 'GGC' is not a stop codon	
+pan_2744	translate_to_proteins	no_start_codon	First codon 'TAT' is not a start codon	
+pan_2798	translate_to_proteins	no_stop_codon	Final codon 'CTA' is not a stop codon	
+pan_2967	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_3042	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_3147	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_3215	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_3286	translate_to_proteins	no_stop_codon	Final codon 'TGG' is not a stop codon	
+pan_3308	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_3309	translate_to_proteins	no_start_codon	First codon 'GCC' is not a start codon	
+pan_3311	translate_to_proteins	length_not_multiple_of_3	Sequence length 926 is not a multiple of three	
+pan_3317	translate_to_proteins	no_stop_codon	Final codon 'GGG' is not a stop codon	
+pan_3318	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_3322	translate_to_proteins	no_start_codon	First codon 'TGG' is not a start codon	
+pan_3326	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_3328	translate_to_proteins	no_stop_codon	Final codon 'TGG' is not a stop codon	
+pan_3777	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_3918	translate_to_proteins	no_stop_codon	Final codon 'TCG' is not a stop codon	
+pan_4036	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4072	translate_to_proteins	length_not_multiple_of_3	Sequence length 472 is not a multiple of three	
+pan_4100	translate_to_proteins	length_not_multiple_of_3	Sequence length 877 is not a multiple of three	
+pan_4132	translate_to_proteins	no_start_codon	First codon 'AAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4165	translate_to_proteins	no_start_codon	First codon 'GCG' is not a start codon	
+pan_4182	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4194	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4314	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4433	translate_to_proteins	no_start_codon	First codon 'CTA' is not a start codon	
+pan_4452	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4454	translate_to_proteins	no_stop_codon	Final codon 'ATA' is not a stop codon	
+pan_4561	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4566	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4812	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_4850	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4869	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4876	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4890	translate_to_proteins	no_stop_codon	Final codon 'AGC' is not a stop codon	
+pan_4897	translate_to_proteins	length_not_multiple_of_3	Sequence length 739 is not a multiple of three	
+pan_4929	translate_to_proteins	length_not_multiple_of_3	Sequence length 1624 is not a multiple of three	
+pan_4934	translate_to_proteins	length_not_multiple_of_3	Sequence length 980 is not a multiple of three	
+pan_4944	translate_to_proteins	length_not_multiple_of_3	Sequence length 821 is not a multiple of three	
+pan_4973	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4987	translate_to_proteins	length_not_multiple_of_3	Sequence length 802 is not a multiple of three	
+pan_4994	translate_to_proteins	length_not_multiple_of_3	Sequence length 5297 is not a multiple of three	
+pan_4997	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_4999	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5000	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5027	translate_to_proteins	no_stop_codon	Final codon 'AGC' is not a stop codon	
+pan_5048	translate_to_proteins	length_not_multiple_of_3	Sequence length 4076 is not a multiple of three	
+pan_5060	translate_to_proteins	no_start_codon	First codon 'TGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5063	translate_to_proteins	length_not_multiple_of_3	Sequence length 820 is not a multiple of three	
+pan_5066	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5071	translate_to_proteins	length_not_multiple_of_3	Sequence length 1601 is not a multiple of three	
+pan_5073	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_5094	translate_to_proteins	length_not_multiple_of_3	Sequence length 644 is not a multiple of three	
+pan_5119	translate_to_proteins	no_start_codon	First codon 'CAC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5122	translate_to_proteins	no_stop_codon	Final codon 'GAG' is not a stop codon	
+pan_5143	translate_to_proteins	no_start_codon	First codon 'TCG' is not a start codon	
+pan_5145	translate_to_proteins	length_not_multiple_of_3	Sequence length 2695 is not a multiple of three	
+pan_5179	translate_to_proteins	no_start_codon	First codon 'TCG' is not a start codon	
+pan_5189	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5194	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5202	translate_to_proteins	length_not_multiple_of_3	Sequence length 457 is not a multiple of three	
+pan_5205	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5207	translate_to_proteins	no_stop_codon	Final codon 'CTC' is not a stop codon	
+pan_5209	translate_to_proteins	no_start_codon	First codon 'CAG' is not a start codon	
+pan_5212	translate_to_proteins	no_stop_codon	Final codon 'CAG' is not a stop codon	
+pan_5216	translate_to_proteins	no_start_codon	First codon 'GCA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5220	translate_to_proteins	no_stop_codon	Final codon 'TGG' is not a stop codon	
+pan_5236	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5238	translate_to_proteins	no_start_codon	First codon 'GAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5266	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5267	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5295	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_5309	translate_to_proteins	length_not_multiple_of_3	Sequence length 862 is not a multiple of three	
+pan_5315	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_5320	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_5331	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_5353	translate_to_proteins	length_not_multiple_of_3	Sequence length 433 is not a multiple of three	
+pan_5408	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_5411	translate_to_proteins	length_not_multiple_of_3	Sequence length 875 is not a multiple of three	
+pan_5463	translate_to_proteins	length_not_multiple_of_3	Sequence length 458 is not a multiple of three	
+pan_5496	translate_to_proteins	length_not_multiple_of_3	Sequence length 1889 is not a multiple of three	
+pan_5518	translate_to_proteins	length_not_multiple_of_3	Sequence length 1606 is not a multiple of three	
+pan_5521	translate_to_proteins	length_not_multiple_of_3	Sequence length 1612 is not a multiple of three	
+pan_5535	translate_to_proteins	length_not_multiple_of_3	Sequence length 1601 is not a multiple of three	
+pan_5582	translate_to_proteins	no_start_codon	First codon 'AAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5608	translate_to_proteins	no_stop_codon	Final codon 'ATC' is not a stop codon	
+pan_5609	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5639	translate_to_proteins	length_not_multiple_of_3	Sequence length 887 is not a multiple of three	
+pan_5673	translate_to_proteins	no_start_codon	First codon 'TCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5701	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5764	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5769	translate_to_proteins	no_start_codon	First codon 'GCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5770	translate_to_proteins	length_not_multiple_of_3	Sequence length 715 is not a multiple of three	
+pan_5771	translate_to_proteins	no_stop_codon	Final codon 'CTG' is not a stop codon	
+pan_5774	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5780	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5781	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5837	translate_to_proteins	length_not_multiple_of_3	Sequence length 1889 is not a multiple of three	
+pan_5840	translate_to_proteins	length_not_multiple_of_3	Sequence length 644 is not a multiple of three	
+pan_5847	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_5852	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5853	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5854	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5855	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5859	translate_to_proteins	length_not_multiple_of_3	Sequence length 1811 is not a multiple of three	
+pan_5866	translate_to_proteins	no_stop_codon	Final codon 'CAG' is not a stop codon	
+pan_5874	translate_to_proteins	no_stop_codon	Final codon 'TGG' is not a stop codon	
+pan_5875	translate_to_proteins	no_stop_codon	Final codon 'CAG' is not a stop codon	
+pan_5878	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5885	translate_to_proteins	length_not_multiple_of_3	Sequence length 808 is not a multiple of three	
+pan_5890	translate_to_proteins	length_not_multiple_of_3	Sequence length 715 is not a multiple of three	
+pan_5924	translate_to_proteins	no_start_codon	First codon 'GGG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_5927	translate_to_proteins	no_stop_codon	Final codon 'CAG' is not a stop codon	
+pan_5938	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_5939	translate_to_proteins	length_not_multiple_of_3	Sequence length 1811 is not a multiple of three	
+pan_5940	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_5941	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_5944	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_5945	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_5963	translate_to_proteins	no_start_codon	First codon 'AAG' is not a start codon	
+pan_6001	translate_to_proteins	length_not_multiple_of_3	Sequence length 457 is not a multiple of three	
+pan_6004	translate_to_proteins	length_not_multiple_of_3	Sequence length 457 is not a multiple of three	
+pan_6043	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6157	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_6242	translate_to_proteins	length_not_multiple_of_3	Sequence length 644 is not a multiple of three	
+pan_6243	translate_to_proteins	length_not_multiple_of_3	Sequence length 809 is not a multiple of three	
+pan_6244	translate_to_proteins	length_not_multiple_of_3	Sequence length 680 is not a multiple of three	
+pan_6246	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_6252	translate_to_proteins	length_not_multiple_of_3	Sequence length 644 is not a multiple of three	
+pan_6257	translate_to_proteins	no_start_codon	First codon 'GGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6302	translate_to_proteins	no_stop_codon	Final codon 'ATA' is not a stop codon	
+pan_6304	translate_to_proteins	no_stop_codon	Final codon 'GGG' is not a stop codon	
+pan_6322	translate_to_proteins	no_start_codon	First codon 'GAT' is not a start codon	
+pan_6328	translate_to_proteins	length_not_multiple_of_3	Sequence length 121 is not a multiple of three	
+pan_6331	translate_to_proteins	length_not_multiple_of_3	Sequence length 463 is not a multiple of three	
+pan_6332	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6334	translate_to_proteins	no_start_codon	First codon 'CAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6335	translate_to_proteins	no_stop_codon	Final codon 'CAG' is not a stop codon	
+pan_6342	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6346	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6354	translate_to_proteins	no_stop_codon	Final codon 'CGG' is not a stop codon	
+pan_6356	translate_to_proteins	no_stop_codon	Final codon 'TTC' is not a stop codon	
+pan_6377	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6442	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_6443	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_6444	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_6449	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_6450	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_6452	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_6453	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_6455	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_6457	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_6459	translate_to_proteins	length_not_multiple_of_3	Sequence length 746 is not a multiple of three	
+pan_6462	translate_to_proteins	no_start_codon	First codon 'GGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6476	translate_to_proteins	no_start_codon	First codon 'AAC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6478	translate_to_proteins	no_stop_codon	Final codon 'GAG' is not a stop codon	
+pan_6499	translate_to_proteins	length_not_multiple_of_3	Sequence length 680 is not a multiple of three	
+pan_6500	translate_to_proteins	length_not_multiple_of_3	Sequence length 680 is not a multiple of three	
+pan_6501	translate_to_proteins	length_not_multiple_of_3	Sequence length 680 is not a multiple of three	
+pan_6503	translate_to_proteins	no_start_codon	First codon 'CAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6507	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_6534	translate_to_proteins	length_not_multiple_of_3	Sequence length 826 is not a multiple of three	
+pan_6586	translate_to_proteins	length_not_multiple_of_3	Sequence length 1028 is not a multiple of three	
+pan_6594	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_6597	translate_to_proteins	no_stop_codon	Final codon 'GGG' is not a stop codon	
+pan_6611	translate_to_proteins	length_not_multiple_of_3	Sequence length 457 is not a multiple of three	
+pan_6644	translate_to_proteins	no_stop_codon	Final codon 'AAA' is not a stop codon	
+pan_6671	translate_to_proteins	no_start_codon	First codon 'CTC' is not a start codon	
+pan_6689	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6703	translate_to_proteins	no_start_codon	First codon 'ACG' is not a start codon	
+pan_6734	translate_to_proteins	no_start_codon	First codon 'TTA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6760	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6761	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6763	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6804	translate_to_proteins	no_start_codon	First codon 'CTC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6814	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6827	translate_to_proteins	no_stop_codon	Final codon 'ATC' is not a stop codon	
+pan_6832	translate_to_proteins	length_not_multiple_of_3	Sequence length 458 is not a multiple of three	
+pan_6842	translate_to_proteins	no_start_codon	First codon 'TTA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6843	translate_to_proteins	no_stop_codon	Final codon 'GCT' is not a stop codon	
+pan_6845	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_6846	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6888	translate_to_proteins	length_not_multiple_of_3	Sequence length 863 is not a multiple of three	
+pan_6889	translate_to_proteins	no_start_codon	First codon 'CCC' is not a start codon	
+pan_6904	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6907	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_6924	translate_to_proteins	no_start_codon	First codon 'CGA' is not a start codon	
+pan_6929	translate_to_proteins	length_not_multiple_of_3	Sequence length 1145 is not a multiple of three	
+pan_6934	translate_to_proteins	no_start_codon	First codon 'TCG' is not a start codon	
+pan_6935	translate_to_proteins	no_start_codon	First codon 'TCG' is not a start codon	
+pan_6936	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_6959	translate_to_proteins	no_stop_codon	Final codon 'CAG' is not a stop codon	
+pan_6981	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7009	translate_to_proteins	length_not_multiple_of_3	Sequence length 1889 is not a multiple of three	
+pan_7012	translate_to_proteins	length_not_multiple_of_3	Sequence length 1889 is not a multiple of three	
+pan_7022	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_7027	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_7035	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TGA' found.	
+pan_7060	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7073	translate_to_proteins	length_not_multiple_of_3	Sequence length 1343 is not a multiple of three	
+pan_7077	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7078	translate_to_proteins	length_not_multiple_of_3	Sequence length 680 is not a multiple of three	
+pan_7079	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_7100	translate_to_proteins	length_not_multiple_of_3	Sequence length 1622 is not a multiple of three	
+pan_7102	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_7104	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_7107	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7112	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7211	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_7213	translate_to_proteins	length_not_multiple_of_3	Sequence length 5239 is not a multiple of three	
+pan_7217	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_7222	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_7254	translate_to_proteins	length_not_multiple_of_3	Sequence length 455 is not a multiple of three	
+pan_7272	translate_to_proteins	length_not_multiple_of_3	Sequence length 1889 is not a multiple of three	
+pan_7290	translate_to_proteins	length_not_multiple_of_3	Sequence length 1196 is not a multiple of three	
+pan_7306	translate_to_proteins	length_not_multiple_of_3	Sequence length 1193 is not a multiple of three	
+pan_7308	translate_to_proteins	length_not_multiple_of_3	Sequence length 644 is not a multiple of three	
+pan_7327	translate_to_proteins	length_not_multiple_of_3	Sequence length 277 is not a multiple of three	
+pan_7346	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_7417	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_7418	translate_to_proteins	length_not_multiple_of_3	Sequence length 940 is not a multiple of three	
+pan_7419	translate_to_proteins	length_not_multiple_of_3	Sequence length 896 is not a multiple of three	
+pan_7423	translate_to_proteins	no_start_codon	First codon 'AGG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7438	translate_to_proteins	no_start_codon	First codon 'TCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7453	translate_to_proteins	no_start_codon	First codon 'TCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7464	translate_to_proteins	no_start_codon	First codon 'GGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7470	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7478	translate_to_proteins	no_start_codon	First codon 'TGT' is not a start codon	
+pan_7479	translate_to_proteins	no_stop_codon	Final codon 'GTT' is not a stop codon	
+pan_7483	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_7484	translate_to_proteins	no_start_codon	First codon 'GAG' is not a start codon	
+pan_7486	translate_to_proteins	no_stop_codon	Final codon 'CGC' is not a stop codon	
+pan_7489	translate_to_proteins	no_start_codon	First codon 'TCA' is not a start codon	
+pan_7492	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_7493	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7497	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7498	translate_to_proteins	no_start_codon	First codon 'CAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7501	translate_to_proteins	no_start_codon	First codon 'AGG' is not a start codon	
+pan_7502	translate_to_proteins	no_start_codon	First codon 'GGA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7508	translate_to_proteins	no_start_codon	First codon 'GGG' is not a start codon	
+pan_7511	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_7514	translate_to_proteins	no_start_codon	First codon 'TCT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7518	translate_to_proteins	no_start_codon	First codon 'GAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7558	translate_to_proteins	no_start_codon	First codon 'AAG' is not a start codon	
+pan_7650	translate_to_proteins	no_start_codon	First codon 'AAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7699	translate_to_proteins	length_not_multiple_of_3	Sequence length 442 is not a multiple of three	
+pan_7700	translate_to_proteins	length_not_multiple_of_3	Sequence length 442 is not a multiple of three	
+pan_7706	translate_to_proteins	no_start_codon	First codon 'CAG' is not a start codon	
+pan_7719	translate_to_proteins	no_start_codon	First codon 'TGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7723	translate_to_proteins	no_start_codon	First codon 'TCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7725	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_7726	translate_to_proteins	no_start_codon	First codon 'TCC' is not a start codon	
+pan_7729	translate_to_proteins	no_start_codon	First codon 'CTT' is not a start codon	
+pan_7736	translate_to_proteins	length_not_multiple_of_3	Sequence length 937 is not a multiple of three	
+pan_7738	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7741	translate_to_proteins	no_start_codon	First codon 'TCC' is not a start codon	
+pan_7742	translate_to_proteins	no_start_codon	First codon 'AAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_7744	translate_to_proteins	no_start_codon	First codon 'CCC' is not a start codon	
+pan_7746	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8025	translate_to_proteins	no_start_codon	First codon 'GTA' is not a start codon	
+pan_8303	translate_to_proteins	no_stop_codon	Final codon 'CTG' is not a stop codon	
+pan_8304	translate_to_proteins	length_not_multiple_of_3	Sequence length 394 is not a multiple of three	
+pan_8314	translate_to_proteins	no_start_codon	First codon 'TTA' is not a start codon	
+pan_8318	translate_to_proteins	no_start_codon	First codon 'GCC' is not a start codon	
+pan_8345	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8400	translate_to_proteins	length_not_multiple_of_3	Sequence length 472 is not a multiple of three	
+pan_8401	translate_to_proteins	no_start_codon	First codon 'TGG' is not a start codon	
+pan_8402	translate_to_proteins	length_not_multiple_of_3	Sequence length 1628 is not a multiple of three	
+pan_8407	translate_to_proteins	no_start_codon	First codon 'TTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8412	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8457	translate_to_proteins	no_start_codon	First codon 'AAC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8460	translate_to_proteins	no_stop_codon	Final codon 'CTT' is not a stop codon	
+pan_8486	translate_to_proteins	length_not_multiple_of_3	Sequence length 881 is not a multiple of three	
+pan_8487	translate_to_proteins	length_not_multiple_of_3	Sequence length 905 is not a multiple of three	
+pan_8490	translate_to_proteins	no_start_codon	First codon 'AAG' is not a start codon	
+pan_8491	translate_to_proteins	length_not_multiple_of_3	Sequence length 881 is not a multiple of three	
+pan_8498	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TGA' found.	
+pan_8499	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_8500	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_8503	translate_to_proteins	length_not_multiple_of_3	Sequence length 1445 is not a multiple of three	
+pan_8504	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_8558	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_8559	translate_to_proteins	no_start_codon	First codon 'TTC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8560	translate_to_proteins	no_start_codon	First codon 'AAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8561	translate_to_proteins	no_start_codon	First codon 'AAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8562	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_8563	translate_to_proteins	no_start_codon	First codon 'GTT' is not a start codon	
+pan_8564	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8565	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8567	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_8569	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_8570	translate_to_proteins	no_start_codon	First codon 'GCT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8571	translate_to_proteins	no_start_codon	First codon 'AAC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8572	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_8575	translate_to_proteins	no_start_codon	First codon 'GGA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8577	translate_to_proteins	no_stop_codon	Final codon 'CCA' is not a stop codon	
+pan_8579	translate_to_proteins	no_start_codon	First codon 'ACG' is not a start codon	
+pan_8580	translate_to_proteins	no_start_codon	First codon 'TTC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8581	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8583	translate_to_proteins	no_start_codon	First codon 'GGA' is not a start codon	
+pan_8584	translate_to_proteins	no_start_codon	First codon 'TAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8587	translate_to_proteins	no_start_codon	First codon 'AGA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8588	translate_to_proteins	no_start_codon	First codon 'AGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8595	translate_to_proteins	length_not_multiple_of_3	Sequence length 5972 is not a multiple of three	
+pan_8612	translate_to_proteins	no_start_codon	First codon 'GCA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8614	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8616	translate_to_proteins	no_start_codon	First codon 'AGG' is not a start codon	
+pan_8617	translate_to_proteins	length_not_multiple_of_3	Sequence length 1258 is not a multiple of three	
+pan_8619	translate_to_proteins	no_stop_codon	Final codon 'AGG' is not a stop codon	
+pan_8622	translate_to_proteins	no_start_codon	First codon 'CAA' is not a start codon	
+pan_8628	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8631	translate_to_proteins	no_start_codon	First codon 'AAT' is not a start codon	
+pan_8638	translate_to_proteins	length_not_multiple_of_3	Sequence length 934 is not a multiple of three	
+pan_8639	translate_to_proteins	length_not_multiple_of_3	Sequence length 932 is not a multiple of three	
+pan_8641	translate_to_proteins	length_not_multiple_of_3	Sequence length 917 is not a multiple of three	
+pan_8642	translate_to_proteins	length_not_multiple_of_3	Sequence length 901 is not a multiple of three	
+pan_8643	translate_to_proteins	no_start_codon	First codon 'TTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8644	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8646	translate_to_proteins	no_start_codon	First codon 'AGG' is not a start codon	
+pan_8652	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8653	translate_to_proteins	length_not_multiple_of_3	Sequence length 442 is not a multiple of three	
+pan_8654	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8658	translate_to_proteins	no_start_codon	First codon 'GTA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8659	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_8660	translate_to_proteins	no_start_codon	First codon 'AAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_8663	translate_to_proteins	length_not_multiple_of_3	Sequence length 889 is not a multiple of three	
+pan_9139	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9150	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_9153	translate_to_proteins	no_start_codon	First codon 'CAC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9155	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_9156	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_9157	translate_to_proteins	no_start_codon	First codon 'AAT' is not a start codon	
+pan_9180	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9183	translate_to_proteins	no_stop_codon	Final codon 'GCG' is not a stop codon	
+pan_9245	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9246	translate_to_proteins	no_start_codon	First codon 'TTC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9249	translate_to_proteins	no_start_codon	First codon 'TTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9250	translate_to_proteins	no_start_codon	First codon 'CGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9266	translate_to_proteins	no_start_codon	First codon 'CAA' is not a start codon	
+pan_9326	translate_to_proteins	no_start_codon	First codon 'ACA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9330	translate_to_proteins	no_start_codon	First codon 'GAG' is not a start codon	
+pan_9331	translate_to_proteins	length_not_multiple_of_3	Sequence length 1247 is not a multiple of three	
+pan_9332	translate_to_proteins	length_not_multiple_of_3	Sequence length 1247 is not a multiple of three	
+pan_9333	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_9404	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9405	translate_to_proteins	length_not_multiple_of_3	Sequence length 932 is not a multiple of three	
+pan_9409	translate_to_proteins	no_start_codon	First codon 'CGA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9412	translate_to_proteins	no_start_codon	First codon 'TGG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9423	translate_to_proteins	no_start_codon	First codon 'CTA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9427	translate_to_proteins	no_start_codon	First codon 'CGG' is not a start codon	
+pan_9430	translate_to_proteins	no_start_codon	First codon 'ACG' is not a start codon	
+pan_9431	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_9434	translate_to_proteins	no_start_codon	First codon 'GAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9435	translate_to_proteins	no_start_codon	First codon 'TAT' is not a start codon	
+pan_9445	translate_to_proteins	no_start_codon	First codon 'GGC' is not a start codon	
+pan_9446	translate_to_proteins	no_start_codon	First codon 'TCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9449	translate_to_proteins	length_not_multiple_of_3	Sequence length 920 is not a multiple of three	
+pan_9458	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_9459	translate_to_proteins	length_not_multiple_of_3	Sequence length 1327 is not a multiple of three	
+pan_9460	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_9461	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_9462	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_9463	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_9467	translate_to_proteins	no_start_codon	First codon 'CGG' is not a start codon	
+pan_9468	translate_to_proteins	no_start_codon	First codon 'AAC' is not a start codon	
+pan_9469	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_9477	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9478	translate_to_proteins	no_start_codon	First codon 'TTA' is not a start codon	
+pan_9481	translate_to_proteins	no_start_codon	First codon 'TGG' is not a start codon	
+pan_9485	translate_to_proteins	no_start_codon	First codon 'CAC' is not a start codon	
+pan_9490	translate_to_proteins	no_start_codon	First codon 'AAG' is not a start codon	
+pan_9491	translate_to_proteins	no_start_codon	First codon 'TTA' is not a start codon	
+pan_9495	translate_to_proteins	no_start_codon	First codon 'CAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9496	translate_to_proteins	no_start_codon	First codon 'TGT' is not a start codon	
+pan_9498	translate_to_proteins	length_not_multiple_of_3	Sequence length 935 is not a multiple of three	
+pan_9502	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_9506	translate_to_proteins	length_not_multiple_of_3	Sequence length 943 is not a multiple of three	
+pan_9856	translate_to_proteins	no_start_codon	First codon 'TGC' is not a start codon	
+pan_9857	translate_to_proteins	length_not_multiple_of_3	Sequence length 1016 is not a multiple of three	
+pan_9860	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_9861	translate_to_proteins	length_not_multiple_of_3	Sequence length 925 is not a multiple of three	
+pan_9862	translate_to_proteins	length_not_multiple_of_3	Sequence length 881 is not a multiple of three	
+pan_9863	translate_to_proteins	length_not_multiple_of_3	Sequence length 881 is not a multiple of three	
+pan_9865	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9868	translate_to_proteins	no_start_codon	First codon 'TTA' is not a start codon	
+pan_9869	translate_to_proteins	no_start_codon	First codon 'AAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9870	translate_to_proteins	no_start_codon	First codon 'AGG' is not a start codon	
+pan_9873	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_9875	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_9876	translate_to_proteins	no_start_codon	First codon 'TGA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9877	translate_to_proteins	length_not_multiple_of_3	Sequence length 928 is not a multiple of three	
+pan_9878	translate_to_proteins	no_start_codon	First codon 'AGC' is not a start codon	
+pan_9887	translate_to_proteins	no_stop_codon	Final codon 'ACA' is not a stop codon	
+pan_9891	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_9892	translate_to_proteins	no_start_codon	First codon 'CAA' is not a start codon	
+pan_9893	translate_to_proteins	length_not_multiple_of_3	Sequence length 863 is not a multiple of three	
+pan_9896	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_9898	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_9899	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9901	translate_to_proteins	no_start_codon	First codon 'AGG' is not a start codon	
+pan_9905	translate_to_proteins	length_not_multiple_of_3	Sequence length 932 is not a multiple of three	
+pan_9911	translate_to_proteins	no_start_codon	First codon 'TGT' is not a start codon	
+pan_9912	translate_to_proteins	no_start_codon	First codon 'TGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9918	translate_to_proteins	no_start_codon	First codon 'GAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9920	translate_to_proteins	no_start_codon	First codon 'GAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_9958	translate_to_proteins	no_start_codon	First codon 'GGG' is not a start codon	
+pan_9959	translate_to_proteins	no_start_codon	First codon 'GGA' is not a start codon	
+pan_9964	translate_to_proteins	no_start_codon	First codon 'GGA' is not a start codon	
+pan_9965	translate_to_proteins	no_stop_codon	Final codon 'ACC' is not a stop codon	
+pan_9973	translate_to_proteins	no_start_codon	First codon 'CAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_10580	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_10583	translate_to_proteins	no_start_codon	First codon 'TTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_10605	translate_to_proteins	no_start_codon	First codon 'GGG' is not a start codon	
+pan_10606	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_10607	translate_to_proteins	length_not_multiple_of_3	Sequence length 1022 is not a multiple of three	
+pan_10608	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_10609	translate_to_proteins	no_start_codon	First codon 'CAT' is not a start codon	
+pan_10611	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_10612	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_10613	translate_to_proteins	no_start_codon	First codon 'GGG' is not a start codon	
+pan_10618	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_10619	translate_to_proteins	length_not_multiple_of_3	Sequence length 1111 is not a multiple of three	
+pan_10622	translate_to_proteins	length_not_multiple_of_3	Sequence length 976 is not a multiple of three	
+pan_10624	translate_to_proteins	length_not_multiple_of_3	Sequence length 941 is not a multiple of three	
+pan_10625	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_10627	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_10634	translate_to_proteins	no_start_codon	First codon 'CAT' is not a start codon	
+pan_10635	translate_to_proteins	no_start_codon	First codon 'GGA' is not a start codon	
+pan_10636	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_10657	translate_to_proteins	no_stop_codon	Final codon 'GTT' is not a stop codon	
+pan_11082	translate_to_proteins	no_start_codon	First codon 'TGT' is not a start codon	
+pan_11398	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11399	translate_to_proteins	no_start_codon	First codon 'TCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11401	translate_to_proteins	no_start_codon	First codon 'TTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11402	translate_to_proteins	length_not_multiple_of_3	Sequence length 862 is not a multiple of three	
+pan_11426	translate_to_proteins	no_start_codon	First codon 'GTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11431	translate_to_proteins	no_start_codon	First codon 'GAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11439	translate_to_proteins	no_start_codon	First codon 'AGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11441	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_11442	translate_to_proteins	length_not_multiple_of_3	Sequence length 142 is not a multiple of three	
+pan_11444	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11445	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_11446	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_11447	translate_to_proteins	no_start_codon	First codon 'TAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11475	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11763	translate_to_proteins	no_start_codon	First codon 'TCT' is not a start codon	
+pan_11764	translate_to_proteins	no_start_codon	First codon 'TGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11766	translate_to_proteins	length_not_multiple_of_3	Sequence length 977 is not a multiple of three	
+pan_11767	translate_to_proteins	no_start_codon	First codon 'AAT' is not a start codon	
+pan_11768	translate_to_proteins	no_start_codon	First codon 'GGC' is not a start codon	
+pan_11773	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11779	translate_to_proteins	no_stop_codon	Final codon 'CGG' is not a stop codon	
+pan_11785	translate_to_proteins	no_start_codon	First codon 'CCG' is not a start codon	
+pan_11786	translate_to_proteins	no_start_codon	First codon 'GTA' is not a start codon	
+pan_11787	translate_to_proteins	length_not_multiple_of_3	Sequence length 889 is not a multiple of three	
+pan_11789	translate_to_proteins	no_stop_codon	Final codon 'GCT' is not a stop codon	
+pan_11791	translate_to_proteins	no_start_codon	First codon 'GGC' is not a start codon	
+pan_11804	translate_to_proteins	no_start_codon	First codon 'TCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11808	translate_to_proteins	no_start_codon	First codon 'CGG' is not a start codon	
+pan_11809	translate_to_proteins	length_not_multiple_of_3	Sequence length 950 is not a multiple of three	
+pan_11814	translate_to_proteins	no_start_codon	First codon 'TTC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11815	translate_to_proteins	length_not_multiple_of_3	Sequence length 827 is not a multiple of three	
+pan_11816	translate_to_proteins	no_start_codon	First codon 'TAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11817	translate_to_proteins	no_start_codon	First codon 'AAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11818	translate_to_proteins	length_not_multiple_of_3	Sequence length 2450 is not a multiple of three	
+pan_11820	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11822	translate_to_proteins	no_start_codon	First codon 'AGA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11827	translate_to_proteins	no_start_codon	First codon 'TAA' is not a start codon	
+pan_11828	translate_to_proteins	no_start_codon	First codon 'ATT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11830	translate_to_proteins	length_not_multiple_of_3	Sequence length 934 is not a multiple of three	
+pan_11833	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_11839	translate_to_proteins	length_not_multiple_of_3	Sequence length 1142 is not a multiple of three	
+pan_11840	translate_to_proteins	no_stop_codon	Final codon 'TTA' is not a stop codon	
+pan_11842	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_11845	translate_to_proteins	length_not_multiple_of_3	Sequence length 1247 is not a multiple of three	
+pan_11847	translate_to_proteins	length_not_multiple_of_3	Sequence length 232 is not a multiple of three	
+pan_11869	translate_to_proteins	no_start_codon	First codon 'AAC' is not a start codon	
+pan_11870	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_11875	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_11876	translate_to_proteins	no_start_codon	First codon 'GCA' is not a start codon	
+pan_11879	translate_to_proteins	length_not_multiple_of_3	Sequence length 947 is not a multiple of three	
+pan_11881	translate_to_proteins	no_start_codon	First codon 'AAG' is not a start codon	
+pan_11884	translate_to_proteins	no_start_codon	First codon 'CGC' is not a start codon	
+pan_11886	translate_to_proteins	no_start_codon	First codon 'AGA' is not a start codon	
+pan_11890	translate_to_proteins	no_start_codon	First codon 'AGG' is not a start codon	
+pan_11891	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_11892	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_11893	translate_to_proteins	length_not_multiple_of_3	Sequence length 1187 is not a multiple of three	
+pan_11894	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_11895	translate_to_proteins	no_start_codon	First codon 'AAC' is not a start codon	
+pan_11896	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_11897	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_11898	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_12176	translate_to_proteins	length_not_multiple_of_3	Sequence length 869 is not a multiple of three	
+pan_12178	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_12179	translate_to_proteins	length_not_multiple_of_3	Sequence length 869 is not a multiple of three	
+pan_12180	translate_to_proteins	no_start_codon	First codon 'TCA' is not a start codon	
+pan_12181	translate_to_proteins	no_start_codon	First codon 'TAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12182	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_12183	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_12184	translate_to_proteins	no_start_codon	First codon 'TTC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12185	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_12187	translate_to_proteins	no_start_codon	First codon 'TCG' is not a start codon	
+pan_12188	translate_to_proteins	no_start_codon	First codon 'TCA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12189	translate_to_proteins	length_not_multiple_of_3	Sequence length 935 is not a multiple of three	
+pan_12190	translate_to_proteins	length_not_multiple_of_3	Sequence length 928 is not a multiple of three	
+pan_12193	translate_to_proteins	no_start_codon	First codon 'ACT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12195	translate_to_proteins	no_start_codon	First codon 'TCA' is not a start codon	
+pan_12196	translate_to_proteins	no_start_codon	First codon 'TAA' is not a start codon	
+pan_12198	translate_to_proteins	no_start_codon	First codon 'CCT' is not a start codon	
+pan_12199	translate_to_proteins	no_start_codon	First codon 'TCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12201	translate_to_proteins	no_start_codon	First codon 'TCT' is not a start codon	
+pan_12204	translate_to_proteins	length_not_multiple_of_3	Sequence length 976 is not a multiple of three	
+pan_12205	translate_to_proteins	no_stop_codon	Final codon 'GCG' is not a stop codon	
+pan_12207	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12210	translate_to_proteins	no_start_codon	First codon 'TGT' is not a start codon	
+pan_12212	translate_to_proteins	length_not_multiple_of_3	Sequence length 803 is not a multiple of three	
+pan_12213	translate_to_proteins	no_start_codon	First codon 'AGG' is not a start codon	
+pan_12223	translate_to_proteins	no_start_codon	First codon 'GGA' is not a start codon	
+pan_12224	translate_to_proteins	no_start_codon	First codon 'ACG' is not a start codon	
+pan_12225	translate_to_proteins	no_start_codon	First codon 'AGG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12226	translate_to_proteins	no_start_codon	First codon 'GAA' is not a start codon	
+pan_12227	translate_to_proteins	no_start_codon	First codon 'GGG' is not a start codon	
+pan_12228	translate_to_proteins	no_start_codon	First codon 'GGG' is not a start codon	
+pan_12229	translate_to_proteins	no_start_codon	First codon 'CCT' is not a start codon	
+pan_12230	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_12231	translate_to_proteins	no_start_codon	First codon 'AAT' is not a start codon	
+pan_12240	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_12241	translate_to_proteins	no_start_codon	First codon 'AAC' is not a start codon	
+pan_12242	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_12243	translate_to_proteins	length_not_multiple_of_3	Sequence length 1177 is not a multiple of three	
+pan_12244	translate_to_proteins	no_start_codon	First codon 'TTA' is not a start codon	
+pan_12245	translate_to_proteins	length_not_multiple_of_3	Sequence length 1309 is not a multiple of three	
+pan_12246	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12248	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_12249	translate_to_proteins	no_start_codon	First codon 'ACG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12251	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_12252	translate_to_proteins	no_start_codon	First codon 'CCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12255	translate_to_proteins	length_not_multiple_of_3	Sequence length 905 is not a multiple of three	
+pan_12261	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAA' found.	
+pan_12264	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TGA' found.	
+pan_12265	translate_to_proteins	no_start_codon	First codon 'TGG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12273	translate_to_proteins	no_start_codon	First codon 'AGG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12280	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12281	translate_to_proteins	no_start_codon	First codon 'AAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12283	translate_to_proteins	length_not_multiple_of_3	Sequence length 907 is not a multiple of three	
+pan_12284	translate_to_proteins	no_start_codon	First codon 'AAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12285	translate_to_proteins	length_not_multiple_of_3	Sequence length 913 is not a multiple of three	
+pan_12286	translate_to_proteins	no_start_codon	First codon 'GGG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12287	translate_to_proteins	no_start_codon	First codon 'TTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12288	translate_to_proteins	no_start_codon	First codon 'TCA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12289	translate_to_proteins	no_start_codon	First codon 'GGC' is not a start codon	
+pan_12290	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12292	translate_to_proteins	length_not_multiple_of_3	Sequence length 878 is not a multiple of three	
+pan_12295	translate_to_proteins	length_not_multiple_of_3	Sequence length 904 is not a multiple of three	
+pan_12296	translate_to_proteins	length_not_multiple_of_3	Sequence length 884 is not a multiple of three	
+pan_12297	translate_to_proteins	length_not_multiple_of_3	Sequence length 905 is not a multiple of three	
+pan_12298	translate_to_proteins	length_not_multiple_of_3	Sequence length 881 is not a multiple of three	
+pan_12300	translate_to_proteins	no_start_codon	First codon 'CAG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12301	translate_to_proteins	no_start_codon	First codon 'AAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12305	translate_to_proteins	length_not_multiple_of_3	Sequence length 1159 is not a multiple of three	
+pan_12319	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12363	translate_to_proteins	no_start_codon	First codon 'TCA' is not a start codon	
+pan_12364	translate_to_proteins	length_not_multiple_of_3	Sequence length 754 is not a multiple of three	
+pan_12365	translate_to_proteins	no_stop_codon	Final codon 'GAA' is not a stop codon	
+pan_12366	translate_to_proteins	length_not_multiple_of_3	Sequence length 832 is not a multiple of three	
+pan_12400	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12446	translate_to_proteins	no_stop_codon	Final codon 'CTT' is not a stop codon	
+pan_12449	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_12450	translate_to_proteins	no_start_codon	First codon 'TAT' is not a start codon	
+pan_12451	translate_to_proteins	no_start_codon	First codon 'CCC' is not a start codon	
+pan_12455	translate_to_proteins	no_start_codon	First codon 'GAT' is not a start codon	
+pan_12456	translate_to_proteins	no_start_codon	First codon 'TTA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12457	translate_to_proteins	no_stop_codon	Final codon 'GGC' is not a stop codon	
+pan_12458	translate_to_proteins	no_start_codon	First codon 'AGG' is not a start codon	
+pan_12459	translate_to_proteins	no_start_codon	First codon 'AAG' is not a start codon	
+pan_12460	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12463	translate_to_proteins	no_start_codon	First codon 'CAC' is not a start codon	
+pan_12466	translate_to_proteins	length_not_multiple_of_3	Sequence length 1229 is not a multiple of three	
+pan_12468	translate_to_proteins	length_not_multiple_of_3	Sequence length 1249 is not a multiple of three	
+pan_12469	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_12471	translate_to_proteins	no_start_codon	First codon 'TCC' is not a start codon	
+pan_12473	translate_to_proteins	length_not_multiple_of_3	Sequence length 884 is not a multiple of three	
+pan_12480	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12483	translate_to_proteins	no_start_codon	First codon 'TAA' is not a start codon	
+pan_12484	translate_to_proteins	length_not_multiple_of_3	Sequence length 874 is not a multiple of three	
+pan_12485	translate_to_proteins	length_not_multiple_of_3	Sequence length 937 is not a multiple of three	
+pan_12486	translate_to_proteins	no_start_codon	First codon 'TAA' is not a start codon	
+pan_12487	translate_to_proteins	no_start_codon	First codon 'TCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12492	translate_to_proteins	no_stop_codon	Final codon 'AGA' is not a stop codon	
+pan_12494	translate_to_proteins	no_start_codon	First codon 'GGC' is not a start codon	
+pan_12495	translate_to_proteins	no_start_codon	First codon 'GCC' is not a start codon	
+pan_12498	translate_to_proteins	length_not_multiple_of_3	Sequence length 1147 is not a multiple of three	
+pan_12500	translate_to_proteins	no_start_codon	First codon 'TCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12504	translate_to_proteins	length_not_multiple_of_3	Sequence length 1159 is not a multiple of three	
+pan_12505	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_12506	translate_to_proteins	length_not_multiple_of_3	Sequence length 794 is not a multiple of three	
+pan_12507	translate_to_proteins	length_not_multiple_of_3	Sequence length 887 is not a multiple of three	
+pan_12508	translate_to_proteins	length_not_multiple_of_3	Sequence length 863 is not a multiple of three	
+pan_12511	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12512	translate_to_proteins	no_start_codon	First codon 'TGT' is not a start codon	
+pan_12551	translate_to_proteins	no_start_codon	First codon 'GAG' is not a start codon	
+pan_12558	translate_to_proteins	no_stop_codon	Final codon 'CAA' is not a stop codon	
+pan_12562	translate_to_proteins	no_start_codon	First codon 'TCG' is not a start codon	
+pan_12573	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TGA' found.	
+pan_12576	translate_to_proteins	length_not_multiple_of_3	Sequence length 1247 is not a multiple of three	
+pan_12578	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_12580	translate_to_proteins	no_stop_codon	Final codon 'CTA' is not a stop codon	
+pan_12625	translate_to_proteins	no_start_codon	First codon 'TAT' is not a start codon	
+pan_12630	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12652	translate_to_proteins	no_start_codon	First codon 'CGA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12659	translate_to_proteins	no_start_codon	First codon 'GGC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12660	translate_to_proteins	no_start_codon	First codon 'AAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12664	translate_to_proteins	no_start_codon	First codon 'GGG' is not a start codon	
+pan_12666	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_12667	translate_to_proteins	no_start_codon	First codon 'CTT' is not a start codon	
+pan_12669	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12672	translate_to_proteins	no_start_codon	First codon 'GCA' is not a start codon	
+pan_12673	translate_to_proteins	length_not_multiple_of_3	Sequence length 1066 is not a multiple of three	
+pan_12674	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_12676	translate_to_proteins	no_start_codon	First codon 'TGG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12679	translate_to_proteins	internal_stop_codon	Extra in frame stop codon 'TAG' found.	
+pan_12680	translate_to_proteins	no_start_codon	First codon 'TAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12682	translate_to_proteins	no_start_codon	First codon 'GTT' is not a start codon	
+pan_12713	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12990	translate_to_proteins	no_start_codon	First codon 'CTG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12992	translate_to_proteins	no_start_codon	First codon 'GCT' is not a start codon	
+pan_12993	translate_to_proteins	no_start_codon	First codon 'AAC' is not a start codon	
+pan_12994	translate_to_proteins	no_start_codon	First codon 'TTA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_12995	translate_to_proteins	length_not_multiple_of_3	Sequence length 862 is not a multiple of three	
+pan_12996	translate_to_proteins	length_not_multiple_of_3	Sequence length 1075 is not a multiple of three	
+pan_12997	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_13000	translate_to_proteins	length_not_multiple_of_3	Sequence length 1069 is not a multiple of three	
+pan_13001	translate_to_proteins	no_start_codon	First codon 'TGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13007	translate_to_proteins	length_not_multiple_of_3	Sequence length 1066 is not a multiple of three	
+pan_13009	translate_to_proteins	no_start_codon	First codon 'AAA' is not a start codon	
+pan_13010	translate_to_proteins	no_start_codon	First codon 'CGG' is not a start codon	
+pan_13013	translate_to_proteins	no_start_codon	First codon 'TGA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13015	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_13016	translate_to_proteins	length_not_multiple_of_3	Sequence length 1075 is not a multiple of three	
+pan_13017	translate_to_proteins	no_start_codon	First codon 'CAG' is not a start codon	
+pan_13018	translate_to_proteins	no_start_codon	First codon 'GAA' is not a start codon	
+pan_13019	translate_to_proteins	no_start_codon	First codon 'ATA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13020	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13021	translate_to_proteins	no_start_codon	First codon 'TTC' is not a start codon	
+pan_13022	translate_to_proteins	no_start_codon	First codon 'TAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13023	translate_to_proteins	no_stop_codon	Final codon 'TTC' is not a stop codon	
+pan_13028	translate_to_proteins	no_stop_codon	Final codon 'AGT' is not a stop codon	
+pan_13030	translate_to_proteins	no_start_codon	First codon 'ATC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13046	translate_to_proteins	no_start_codon	First codon 'TTA' is not a start codon	
+pan_13054	translate_to_proteins	no_start_codon	First codon 'TGG' is not a start codon	
+pan_13055	translate_to_proteins	no_start_codon	First codon 'GAA' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13063	translate_to_proteins	no_start_codon	First codon 'TCT' is not a start codon	
+pan_13066	translate_to_proteins	no_start_codon	First codon 'GCA' is not a start codon	
+pan_13070	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13075	translate_to_proteins	no_start_codon	First codon 'GGA' is not a start codon	
+pan_13076	translate_to_proteins	no_start_codon	First codon 'AAT' is not a start codon	
+pan_13077	translate_to_proteins	no_start_codon	First codon 'TAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13078	translate_to_proteins	no_start_codon	First codon 'TCG' is not a start codon	
+pan_13081	translate_to_proteins	no_start_codon	First codon 'TCA' is not a start codon	
+pan_13082	translate_to_proteins	length_not_multiple_of_3	Sequence length 941 is not a multiple of three	
+pan_13083	translate_to_proteins	no_start_codon	First codon 'CTT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13084	translate_to_proteins	no_start_codon	First codon 'AAG' is not a start codon	
+pan_13085	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_13086	translate_to_proteins	no_start_codon	First codon 'CGT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13087	translate_to_proteins	no_start_codon	First codon 'GCC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13093	translate_to_proteins	no_stop_codon	Final codon 'TCG' is not a stop codon	
+pan_13094	translate_to_proteins	length_not_multiple_of_3	Sequence length 940 is not a multiple of three	
+pan_13096	translate_to_proteins	no_stop_codon	Final codon 'AGA' is not a stop codon	
+pan_13097	translate_to_proteins	length_not_multiple_of_3	Sequence length 976 is not a multiple of three	
+pan_13101	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_13102	translate_to_proteins	no_start_codon	First codon 'GGT' is not a start codon	
+pan_13104	translate_to_proteins	no_stop_codon	Final codon 'GCG' is not a stop codon	
+pan_13105	translate_to_proteins	length_not_multiple_of_3	Sequence length 728 is not a multiple of three	
+pan_13106	translate_to_proteins	length_not_multiple_of_3	Sequence length 976 is not a multiple of three	
+pan_13108	translate_to_proteins	no_start_codon	First codon 'CCA' is not a start codon	
+pan_13109	translate_to_proteins	no_start_codon	First codon 'TTT' is not a start codon	
+pan_13110	translate_to_proteins	no_start_codon	First codon 'AGA' is not a start codon	
+pan_13112	translate_to_proteins	no_start_codon	First codon 'CAA' is not a start codon	
+pan_13113	translate_to_proteins	no_start_codon	First codon 'GAT' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13116	translate_to_proteins	length_not_multiple_of_3	Sequence length 1180 is not a multiple of three	
+pan_13117	translate_to_proteins	length_not_multiple_of_3	Sequence length 935 is not a multiple of three	
+pan_13120	translate_to_proteins	no_start_codon	First codon 'TCG' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13121	translate_to_proteins	length_not_multiple_of_3	Sequence length 926 is not a multiple of three	
+pan_13143	translate_to_proteins	no_start_codon	First codon 'TGT' is not a start codon	
+pan_13144	translate_to_proteins	no_stop_codon	Final codon 'TTG' is not a stop codon	
+pan_13145	translate_to_proteins	length_not_multiple_of_3	Sequence length 757 is not a multiple of three	
+pan_13146	translate_to_proteins	no_stop_codon	Final codon 'GCG' is not a stop codon	
+pan_13153	translate_to_proteins	no_start_codon	First codon 'TTC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13442	translate_to_proteins	length_not_multiple_of_3	Sequence length 1243 is not a multiple of three	
+pan_13443	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_13444	translate_to_proteins	no_start_codon	First codon 'TTC' is not an allowed start codon (ATG, GTG, TTG)	
+pan_13447	translate_to_proteins	length_not_multiple_of_3	Sequence length 1228 is not a multiple of three	
+pan_13448	translate_to_proteins	length_not_multiple_of_3	Sequence length 823 is not a multiple of three	
+pan_13460	translate_to_proteins	no_start_codon	First codon 'GGA' is not a start codon	
+pan_13717	translate_to_proteins	length_not_multiple_of_3	Sequence length 980 is not a multiple of three	

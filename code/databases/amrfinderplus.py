@@ -5,7 +5,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import own_headers, find_genes_from_database
 from targets import gene_target
 
 agg_funcs = {
@@ -47,26 +47,26 @@ def add_amrfinderplus_annotations(file: str, onto: Ontology, logger, db_name: st
     for gene, og in matched_genes.items():
 
         # Extract the fasta header for the current gene
-        fasta_header = [fh for fh in og.original_fasta_header if db_name in fh][0]
+        for fasta_header in own_headers(gene, db_name):
 
-        # Match the annotation data based on the refseq protein accession
-        m = amrfinderplus_anno.loc[amrfinderplus_anno["refseq_protein_accession"] == fasta_header.split('|')[1]]
-        m = m.groupby("refseq_protein_accession").agg(agg_funcs).reset_index()
+            # Match the annotation data based on the refseq protein accession
+            m = amrfinderplus_anno.loc[amrfinderplus_anno["refseq_protein_accession"] == fasta_header.split('|')[1]]
+            m = m.groupby("refseq_protein_accession").agg(agg_funcs).reset_index()
 
-        # Log if no matches were foiund
-        if m.shape[0] == 0:
-            failed_matches.append(f"{gene.name} ({og.name})")
-            continue
+            # Log if no matches were foiund
+            if m.shape[0] == 0:
+                failed_matches.append(f"{gene.name} ({og.name})")
+                continue
 
-        # Split the antibiotic classes and add those annotations to the gene instances
-        ab_classes = m['class'].item().split('/')
-        for ab_class in ab_classes:
-            ab_class = compound2compound.get(ab_class.title(), ab_class.title())
-            success_match = gene_target(gene, og, target=ab_class, onto=onto, db_name=db_name)
+            # Split the antibiotic classes and add those annotations to the gene instances
+            ab_classes = m['class'].item().split('/')
+            for ab_class in ab_classes:
+                ab_class = compound2compound.get(ab_class.title(), ab_class.title())
+                success_match = gene_target(gene, og, target=ab_class, onto=onto, db_name=db_name)
 
-            # log if no successful match
-            if not success_match:
-                failed_ab_matches[ab_class] = f"{gene.name} ({og.name})"
+                # log if no successful match
+                if not success_match:
+                    failed_ab_matches[ab_class] = f"{gene.name} ({og.name})"
 
     # Output logging messages for any failed matches
     if len(failed_matches) > 0:

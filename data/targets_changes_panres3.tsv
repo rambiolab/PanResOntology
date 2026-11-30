@@ -1,0 +1,79 @@
+sheet	entry	column	old	new	reason
+antibiotic	Fusidic Acid	class	Fosfomycin	Fusidane	Fusidic acid is a steroid antibacterial (fusidane), not fosfomycin
+antibiotic	Fusidane	class	Fosfomycin	Fusidane	Fusidane is not fosfomycin
+antibiotic	elfamycin	class	Streptogramin	Elfamycin	Elfamycins act on EF-Tu; not streptogramins
+antibiotic	elfamycin	group	Streptogramins	Elfamycins	group to match the class
+antibiotic	Streptothricin	class	Aminoglycoside	Nucleoside	Not an aminoglycoside; CARD: nucleoside antibiotic
+antibiotic	Streptothricin	group	Aminoglycosides	Nucleosides	group to match the class
+antibiotic	Puromycin	class	Aminoglycoside	Nucleoside	Aminonucleoside, not an aminoglycoside
+antibiotic	Puromycin	group	Aminoglycosides	Nucleosides	group to match the class
+antibiotic	tetracenomycin	class	Tetracycline	Tetracenomycin	Aromatic polyketide, not a tetracycline; CARD: tetracenomycin antibiotic
+antibiotic	tetracenomycin	group	Tetracyclines		group to match the class
+antibiotic	Cycloserine	class	Oxazolidinone	Cycloserine	Not a linezolid-type oxazolidinone; CARD: cycloserine-like antibiotic
+antibiotic	Cycloserine	group	Oxazolidinones	Cycloserine	group to match the class
+antibiotic	D-cycloserine	class	Antimycobacterial	Cycloserine	Antimycobacterial is a clinical-use group, not a drug class
+antibiotic	D-cycloserine	group	Antimycobacterials	Cycloserine	group to match the class
+antibiotic	Isoniazid	class	Antitubercular	Isoniazid	Antitubercular is a clinical-use group; CARD: isoniazid-like antibiotic
+antibiotic	Isoniazid	group			group to match the class
+antibiotic	Mupirocin	class	Topical	Mupirocin	Topical is a route of use; CARD: mupirocin-like antibiotic
+antibiotic	Mupirocin	group			group to match the class
+antibiotic	Pseudomonic Acid	class	Topical	Mupirocin	Topical is a route of use
+antibiotic	Pseudomonic Acid	group			group to match the class
+antibiotic	Nitazoxanide	class	Nitroimidazole	Nitrothiazole	A nitrothiazole, not a nitroimidazole
+antibiotic	Nitazoxanide	group	Nitroimidazoles		group to match the class
+antibiotic	Nosiheptide	class	Streptogramin	Peptide	A thiopeptide like thiostrepton, not a streptogramin
+antibiotic	Nosiheptide	group	Streptogramins	Thiopeptide	group to match the class
+antibiotic	Furazolidone	class	Nitroimidazole	Nitrofuran	A nitrofuran, not a nitroimidazole
+antibiotic	Furazolidone	group	Nitroimidazoles	Nitrofurans	group to match the class
+antibiotic	Tiamulin	class	Pleuromutilins	Pleuromutilin	One spelling: Pleuromutilin (was Pleuromutilins)
+antibiotic	Bacitracin	class	Polypeptide	Peptide	One name for peptide antibiotics: Peptide (was Polypeptide)
+antibiotic	Avibactam	group	Carbapenems	Beta-lactamase inhibitors	Avibactam is a beta-lactamase inhibitor, not a carbapenem
+antibiotic	Oxazolidinone	row	Oxazolidinone | Synthetic	(removed)	'Synthetic' is not a class, and the row made the Oxazolidinone class a child of it
+antibiotic	Polyketide	row	Polyketide | Polypeptide	(removed)	Polyketide is a biosynthetic family, not a drug class
+antibiotic	Cortisporin	row	Cortisporin | Steroid Antibacterial | combination of hydrocortisone, neomycin, and polymyxin B	(removed)	Brand-name cream (neomycin + polymyxin B + hydrocortisone), not a drug
+antibiotic	Lotrisone	row	Lotrisone | Steroid Antibacterial | combination of betamethasone with clotrimazole	(removed)	Brand-name cream (clotrimazole + betamethasone), no antibacterial drug
+antibiotic	Fibrinolysin	row	Chloramphenicols | Fibrinolysin | Phenicol | Elase-Chloromycetin	(removed)	An enzyme, not an antibiotic
+antibiotic	Trometamol	row	Fosfomycins | Trometamol | Fosfomycin	(removed)	Counterion of fosfomycin trometamol, not an antibiotic alone
+antibiotic	Tromethamine	row	Fosfomycins | Tromethamine | Fosfomycin | Monurol	(removed)	Same compound as trometamol
+antibiotic	Chloramphenicol Ophthalmic	row	Chloramphenicols | Chloramphenicol Ophthalmic | Phenicol | hloromycetin Ophthalmic, Chloroptic, AK-Chlor, Ocu-Chlor, Chloroptic S.O.P.	(removed)	A formulation of chloramphenicol, not a separate drug
+antibiotic	Chloramphenicol Otic	row	Chloramphenicols | Chloramphenicol Otic | Phenicol	(removed)	A formulation of chloramphenicol, not a separate drug
+antibiotic	Ribostamycin	row		Aminoglycosides | Ribostamycin | Aminoglycoside	Missing: ResFinder gives ribostamycin for aph(3') genes (unmatched in the 2026-11-06 build)
+antibiotic	Daptomycin	row		Lipopeptides | Daptomycin | Lipopeptide | Cubicin	The Lipopeptide class had no drug
+biocides	6-diamidino-2-phenylindole (DAPI)	Class	Diamindine	Diamidine	Typo (Diamindine) made a separate class
+biocides	Metformin	Class	Biguanide	Biguanides	One spelling: Biguanides, as chlorhexidine and alexidine
+unclassified	Nucleoside	row	Nucleoside | glycosylamines | DNA	(removed)	Caught CARD's 'nucleoside antibiotic' labels; nucleoside antibiotics now have the class Nucleoside
+unclassified	Spermidine	row	Spermidine | Polyamines	(removed)	Listed twice; the lower-case row with class Polyamine is kept
+unclassified	Spermine	row	Spermine | Polyamines	(removed)	Listed twice; the lower-case row with class Polyamine is kept
+mechanisms	Ribosylation	Equivalent to		Antibiotic Inactivation	Same mechanism under another name (ADP-ribosylation of the antibiotic is inactivation, as in CARD)
+mechanisms	Increased efflux	Equivalent to		Antibiotic Efflux	Same mechanism under another name
+mechanisms	Enzymatic modification	Equivalent to		Antibiotic Inactivation	Same mechanism under another name
+mechanisms	Target modification	Equivalent to		Antibiotic Target Alteration	Same mechanism under another name
+antibiotic	Balofloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Besifloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Ciprofloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Clinafloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Delafloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Enoxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Finafloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Gatifloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Gemifloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Levofloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Lomefloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Moxifloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Nadifloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Norfloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Ofloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Pefloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Prulifloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Sitafloxacin 	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Sparfloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Trovafloxacin	class	Fluoroquinolone	Quinolone	One class for quinolones and fluoroquinolones (decision of the authors, 26 Nov 2026); fluoroquinolones are a subgroup of quinolones
+antibiotic	Fluoroquinolone	row	Fluoroquinolone (class)	removed	Database labels 'fluoroquinolone' now map to the class Quinolone (code/targets.py CLASS_SYNONYMS)
+biocides	Linoleic Acid	row	Linoleic Acid (Antibacterial Free Fatty Acids)	removed	Also in the unclassified sheet; kept there only (solvent, fatty acid or glycerol, not a biocide) (decision of the authors, 26 Nov 2026)
+biocides	Oleic Acid	row	Oleic Acid (Antibacterial Free Fatty Acids)	removed	Also in the unclassified sheet; kept there only (solvent, fatty acid or glycerol, not a biocide) (decision of the authors, 26 Nov 2026)
+biocides	Pentane	row	Pentane (Alkane)	removed	Also in the unclassified sheet; kept there only (solvent, fatty acid or glycerol, not a biocide) (decision of the authors, 26 Nov 2026)
+biocides	Glycerol	row	Glycerol (Alcohol)	removed	Also in the unclassified sheet; kept there only (solvent, fatty acid or glycerol, not a biocide) (decision of the authors, 26 Nov 2026)
+biocides	Diphenyl Ether	row	Diphenyl Ether (Phenyl)	removed	Also in the unclassified sheet; kept there only (solvent, fatty acid or glycerol, not a biocide) (decision of the authors, 26 Nov 2026)
+biocides	Cyclohexane	row	Cyclohexane (Cycloalkane)	removed	Also in the unclassified sheet; kept there only (solvent, fatty acid or glycerol, not a biocide) (decision of the authors, 26 Nov 2026)
+unclassified	Sodium Taurocholate	row	Sodium Taurocholate (Acid)	removed	Also in the biocides sheet; bile salts stay biocides (detergents), class Acid (decision of the authors, 26 Nov 2026)
+unclassified	Sodium Cholate	row	Sodium Cholate (Acid)	removed	Also in the biocides sheet; bile salts stay biocides (detergents), class Acid (decision of the authors, 26 Nov 2026)
