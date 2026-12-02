@@ -47,6 +47,4 @@ This figure shows the information structured in the ontology for the `pan_1` gen
 
 If you use PanRes, please cite:
 
-Vojtková M, et al. PanRes: A database of latent and acquired antimicrobial resistance allowing 3D-based protein homology search.
-
-Preprint: https://doi.org/10.64898/2026.06.22.733705
+Vojtková M, et al. PanRes: a database of latent and acquired antimicrobial resistance allowing 3D-based protein homology search. *Bioinformatics* 2026;42(10). https://doi.org/10.1093/bioinformatics/btag776
