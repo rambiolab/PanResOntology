@@ -5,7 +5,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database, get_instance
+from functions import own_headers, find_genes_from_database, get_instance
 from targets import gene_target
 
 megares2class = {
@@ -13,6 +13,10 @@ megares2class = {
     'Mls': 'Macrolide/Lincosamide/Streptogramin B',
     'Aluminum': 'Aluminium'
 }
+
+# MegaRes files polymyxin resistance (mcr, eptB, ...) under 'Lipopeptides'; daptomycin genes keep Lipopeptide
+# (decision of the authors, 26 Nov 2026)
+LIPOPEPTIDE_KEEP = 'daptomycin'
 
 to_skip = [
     'Multi-Drug', 
@@ -59,23 +63,26 @@ def add_megares_annotations(onto: Ontology, mappingfile: str, logger, db_name: s
     # Loop through matched pan_ genes and original gene names to add the annotations
     for gene, og in matched_genes.items():
         # Extract and clean the fasta header for the current gene
-        fasta_header = og.original_fasta_header[0].replace(f"|{db_name}", "")
-        split_fasta_header = fasta_header.split('|')
+        for fasta_header in own_headers(gene, db_name):
+            fasta_header = fasta_header.replace(f"|{db_name}", "")
+            split_fasta_header = fasta_header.split('|')
 
-        resistance_classes = split_fasta_header[2]
+            resistance_classes = split_fasta_header[2]
 
-        # Clean and format resistance class names
-        resistance_classes = p.sub(lambda m: ' ' if m.group(0) == '_' else '', resistance_classes.lower()).title()
-        resistance_classes = megares2class.get(resistance_classes, resistance_classes)
+            # Clean and format resistance class names
+            resistance_classes = p.sub(lambda m: ' ' if m.group(0) == '_' else '', resistance_classes.lower()).title()
+            resistance_classes = megares2class.get(resistance_classes, resistance_classes)
+            if resistance_classes == 'Lipopeptide' and LIPOPEPTIDE_KEEP not in fasta_header.lower():
+                resistance_classes = 'Polymyxin'
         
-        # Add annotations for each resistance class
-        for resistance_class in resistance_classes.split('/'):
-            if resistance_class in to_skip: 
-                continue
-            success_match = gene_target(gene, og, target=resistance_class, onto=onto, db_name=db_name)
-            # log if no match
-            if not success_match:
-                    failed_type_matches[resistance_class].append(f"{gene.name} ({og.name})")
+            # Add annotations for each resistance class
+            for resistance_class in resistance_classes.split('/'):
+                if resistance_class in to_skip: 
+                    continue
+                success_match = gene_target(gene, og, target=resistance_class, onto=onto, db_name=db_name)
+                # log if no match
+                if not success_match:
+                        failed_type_matches[resistance_class].append(f"{gene.name} ({og.name})")
             
         # Get the original database from which MEGARes pulled the genes
         megares_original = megares_mappings.loc[megares_mappings['MEGARes_header'].fillna('').str.startswith(og.name + '|')]

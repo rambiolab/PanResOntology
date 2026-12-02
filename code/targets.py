@@ -176,6 +176,10 @@ def remove_unused_subclasses_with_property(onto: Ontology, parent_cls: Thing, pr
     logger.info(f"Destroyed {len(unused_subclasses)}/{len(all_classes)} subclasses of {parent_cls.name}")
 
 
+# Database labels that name a subgroup of an ontology class (decision of the authors, 26 Nov 2026): fluoroquinolones
+# are quinolones, so 'fluoroquinolone' labels (CARD, MegaRes, ARG-ANNOT) go to the class Quinolone.
+CLASS_SYNONYMS = {'Fluoroquinolone': 'Quinolone'}
+
 def gene_target(gene: Thing, og: Thing, target: str, onto: Ontology, db_name: str = None):
     """Assign a resistance target to a gene and its original gene instance in the ontology.
 
@@ -200,6 +204,11 @@ def gene_target(gene: Thing, og: Thing, target: str, onto: Ontology, db_name: st
 
     # Replace spaces and dashes with underscores
     target = target.replace(" ", "_").replace("-", "_").title()
+    target = CLASS_SYNONYMS.get(target, target)
+
+    # A label without a drug name (e.g. a bare '+') is not a target
+    if not target.strip("+_ "):
+        return False
 
     # Get class from the ontology
     target_instance = None
@@ -252,6 +261,13 @@ def gene_target(gene: Thing, og: Thing, target: str, onto: Ontology, db_name: st
             if any([onto.AntibioticResistanceClass in target_relation.is_a, onto.BiocideClass in target_relation.is_a]):
                 gene.has_resistance_class.append(target_relation)
                 og.has_resistance_class.append(target_relation)
+            # A drug combination is a subtype of its ingredients (e.g. Amoxicillin+Clavulanic_Acid of Amoxicillin);
+            # the gene gets the ingredients' classes, which the step above does not reach.
+            elif target_instance.is_drug_combination and onto.AntibioticResistancePhenotype in target_relation.is_a:
+                for ingredient_class in target_relation.is_a:
+                    if onto.AntibioticResistanceClass in ingredient_class.is_a:
+                        gene.has_resistance_class.append(ingredient_class)
+                        og.has_resistance_class.append(ingredient_class)
             
             # elif any([onto.ResistanceMechanism in target_relation.is_a]):
             #     gene.has_mechanism_of_resistance.append(target_relation)

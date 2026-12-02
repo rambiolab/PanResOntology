@@ -4,7 +4,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import own_headers, find_genes_from_database
 from targets import gene_target
 
 # Missing acronyms:
@@ -54,7 +54,12 @@ fg2class = {
     'SPT': 'Spectinomycin',
     'MEM': 'Meropenem',
     'TZB': 'Tazobactam',
-    'ERY': 'Erythromycin' 
+    'ERY': 'Erythromycin',
+    # Codes looked up in the ResFinderFG phenotype table (bitbucket genomicepidemiology/resfinderfg_db, phenotypes.txt)
+    'SIS': 'Sisomicin',          # GQ343178/81/86, KC520487
+    'STR': 'Streptomycin',       # JX875573
+    'CEF': 'Ceftiofur',          # KM113767-73 (Udikovic-Kolic et al. 2014)
+    'STX': 'Cotrimoxazole',      # MK159018-21 (dihydropteroate synthases)
 
 }
 
@@ -79,7 +84,8 @@ def add_resfinderfg_annotations(file: str, onto: Ontology, logger, db_name: str 
     for l in lines:
         ll = l.split(':')
         if len(ll) == 2:
-            fg2class[ll[0].strip()]=ll[1].strip()
+            # the hand-checked codes above win (the file spells SIS as 'sisomycin')
+            fg2class.setdefault(ll[0].strip(), ll[1].strip())
 
     # Lists for storing failed acronym matches
     failed_acronym_matches = defaultdict(list)
@@ -90,20 +96,21 @@ def add_resfinderfg_annotations(file: str, onto: Ontology, logger, db_name: str 
     # Loop through each matched gene and add annotations
     for gene, og in matched_genes.items():
         # Extract and clean the fasta header for the current gene
-        fasta_header = og.original_fasta_header[0].replace(f"|{db_name}", "")
-        ab_class_acronym = fasta_header.split('|')[-1]
-        ab_class_name = fg2class.get(ab_class_acronym, ab_class_acronym).title()
+        for fasta_header in own_headers(gene, db_name):
+            fasta_header = fasta_header.replace(f"|{db_name}", "")
+            ab_class_acronym = fasta_header.split('|')[-1]
+            ab_class_name = fg2class.get(ab_class_acronym, ab_class_acronym).title()
 
-        # Add resistance links
-        success_match = gene_target(gene, og, target=ab_class_name, onto=onto, db_name=db_name)
-        # log if no match
-        if not success_match:
-            failed_acronym_matches[ab_class_acronym].append(f"{gene.name} ({og.name})")
+            # Add resistance links
+            success_match = gene_target(gene, og, target=ab_class_name, onto=onto, db_name=db_name)
+            # log if no match
+            if not success_match:
+                failed_acronym_matches[ab_class_acronym].append(f"{gene.name} ({og.name})")
 
-        # Add accession numbers
-        dna_acc = fasta_header.split('|')[1]
-        gene.accession.append(dna_acc)
-        og.accession.append(dna_acc)
+            # Add accession numbers
+            dna_acc = fasta_header.split('|')[1]
+            gene.accession.append(dna_acc)
+            og.accession.append(dna_acc)
     
     # Output logging messages for any failed matches
     if len(failed_acronym_matches) > 0:

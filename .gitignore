@@ -15,7 +15,7 @@
 
 # folders
 /app
-*/__pycache__/
+__pycache__/
 .ipynb_checkpoints/
 .virtual_documents/
 .vscode/

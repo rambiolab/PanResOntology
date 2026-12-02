@@ -4,13 +4,18 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import own_headers, find_genes_from_database
 from targets import gene_target
 
 acr2class = {
     'AGly': 'Aminoglycoside',
     'Bla': 'Beta-Lactam',
     'Fos': 'Fosfomycin',
+    'Fcyn': 'Fosfomycin',   # e.g. FosX_CC, FomC (decision of the authors, 26 Nov 2026)
+    'Fcd': 'Fusidane',          # fus genes
+    'Oxzln': 'Oxazolidinone',   # optrA, poxtA
+    'Ntmdz': 'Nitroimidazole',  # nim genes
+    'Mupirocin': 'Mupirocin',   # mupB
     'Flq': 'Fluoroquinolone',
     'Gly': 'Glycopeptide',
     'MLS': 'Macrolide/Lincosamide/Streptogramin B',
@@ -43,32 +48,32 @@ def add_argannot_annotations(onto: Ontology, logger, db_name: str = 'ARGANNOT'):
     failed_ab_matches = defaultdict(list)
 
     # Compile a regular expression to match class acronyms in fasta headers
-    p = re.compile(r"\|\((\w{3,4})\)")
+    p = re.compile(r"\|\((\w{3,9})\)")
 
     # Loop through matched pan_ genes and original gene names to add the annotations
     for gene, og in matched_genes.items():
         # Extract the fasta header for the current gene
-        fasta_header = [fh for fh in og.original_fasta_header if db_name in fh][0]
+        for fasta_header in own_headers(gene, db_name):
         
-        # Match the class acronym using the regular expression
-        m = p.findall(fasta_header)
-        ab_acronym = m[0] if m else None
+            # Match the class acronym using the regular expression
+            m = p.findall(fasta_header)
+            ab_acronym = m[0] if m else None
 
-        # Check if the acronym is valid and is in the acr2class dictionary
-        if ab_acronym is not None and ab_acronym in acr2class.keys():
-            antibiotics = acr2class[ab_acronym].title()
+            # Check if the acronym is valid and is in the acr2class dictionary
+            if ab_acronym is not None and ab_acronym in acr2class.keys():
+                antibiotics = acr2class[ab_acronym].title()
 
-            # Ad the annotations for the gene in question
-            for ab in antibiotics.split('/'):
-                success_match = gene_target(gene, og, target=ab, onto=onto, db_name=db_name)
+                # Ad the annotations for the gene in question
+                for ab in antibiotics.split('/'):
+                    success_match = gene_target(gene, og, target=ab, onto=onto, db_name=db_name)
 
-                # log if no successful match
-                if not success_match:
-                    failed_ab_matches[ab].append(f"{gene.name} ({og.name})")
+                    # log if no successful match
+                    if not success_match:
+                        failed_ab_matches[ab].append(f"{gene.name} ({og.name})")
         
-        # log if no successful acronym match
-        else:
-            failed_regex_matches.append(f"{gene.name} ({og.name})")
+            # log if no successful acronym match
+            else:
+                failed_regex_matches.append(f"{gene.name} ({og.name})")
         
     # Output logging messages if any failed matches
     if len(failed_regex_matches) > 0:

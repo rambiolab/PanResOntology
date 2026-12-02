@@ -6,7 +6,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import find_genes_from_database, own_headers
 from targets import gene_target
 
 agg_funcs = {
@@ -69,12 +69,17 @@ def add_csabapal_annotations(file: str, onto: Ontology, logger, db_name: str = '
     # Loop through each matched gene and add the annotations to it
     for gene, og in matched_genes.items():
 
-        # Match the annotation data based on the original gene name
-        m = anno.loc[anno['orf_unique'] == og.name,]
-        m = m.groupby('orf_unique').agg(agg_funcs).reset_index()
-        
+        # Every CsabaPal record of this gene (a gene can carry several ORF records, e.g. chryso- and david-
+        # screens, each with its own selection antibiotics): the union of their antibiotics, in a fixed order
+        orfs = [header.rsplit('|', 1)[0] for header in own_headers(gene, db_name)]
+        m = anno.loc[anno['orf_unique'].isin(orfs)]
+        if m.shape[0] == 0:
+            failed_matches[None].append(f"{gene.name} ({og.name})")
+            continue
+        antibiotics = sorted({ab for value in m['antibiotic'] for ab in str(value).split('/')})
+
         # Loop through the acronyms for the antibiotics used in the study
-        for ab_short in m['antibiotic'].item().split('/'):
+        for ab_short in antibiotics:
             ab = acr2ab.get(ab_short, None)
 
             # Log if no translation found
@@ -91,7 +96,7 @@ def add_csabapal_annotations(file: str, onto: Ontology, logger, db_name: str = '
     
     # Output logging messages for any failed matches            
     if len(failed_matches) > 0:
-        logger.error(f"{db_name}: Failed to find acronyms translations for: {', '.join(failed_matches)}")    
+        logger.error(f"{db_name}: Failed to find acronym translations or records for: {'; '.join(f'{k}: {", ".join(v)}' for k, v in failed_matches.items())}")    
     
     if len(failed_ab_matches) > 0:
         failed_ab_matches_string = "\n".join([f"{k}: {', '.join(v)}" for k, v in failed_ab_matches.items()])

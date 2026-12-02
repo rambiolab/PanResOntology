@@ -6,7 +6,7 @@ from collections import defaultdict
 
 import sys
 sys.path.append('..')
-from functions import find_genes_from_database
+from functions import own_headers, find_genes_from_database
 from targets import gene_target
 
 metal2metal = {
@@ -41,22 +41,22 @@ def add_metalres_annotations(onto: Ontology, logger, db_name: str = 'MetalRes'):
     for gene, og in matched_genes.items():
 
         # Extract the fasta header for the current gene
-        fasta_header = [fh for fh in og.original_fasta_header if fh.endswith(db_name)][0]
+        for fasta_header in own_headers(gene, db_name):
 
-        # Match the metal resistance using the regular expression
-        m = p.findall(fasta_header)
-        if len(m) == 1:
-            metals = m[0].split('/')
-            for metal in metals:
-                metal = metal2metal.get(metal, metal)
-                success_match = gene_target(gene=gene, og=og, target=metal, onto=onto, db_name=db_name)
+            # Match the metal resistance using the regular expression
+            m = p.findall(fasta_header)
+            if len(m) == 1:
+                metals = m[0].split('/')
+                for metal in metals:
+                    metal = metal2metal.get(metal, metal)
+                    success_match = gene_target(gene=gene, og=og, target=metal, onto=onto, db_name=db_name)
 
-                # log if no successful matching
-                if not success_match:
-                    failed_class_matches[metal].append(f"{gene.name} ({og.name})")
-        # log if no metal could be found in the fasta header
-        else:
-            failed_type_matches[metal].append(f"{gene.name} ({og.name})")
+                    # log if no successful matching
+                    if not success_match:
+                        failed_class_matches[metal].append(f"{gene.name} ({og.name})")
+            # log if no metal could be found in the fasta header
+            else:
+                failed_type_matches[fasta_header].append(f"{gene.name} ({og.name})")
         
         # Add accession to the gene instances
         accession = og.name.split('_')[-1]
