@@ -42,7 +42,7 @@ import model
 from release import Release
 from databases import panres, resfinder, resfinderfg, card, megares, amrfinderplus, argannot, metalres, bacmet, csabapal
 from targets import *
-from functions import export_panres2_tables
+from functions import export_tables
 
 logger.add(str(output_dir / "panres_messages.log"), mode="w")   # a fresh log for each build
 release = Release(release_dir)
@@ -103,5 +103,5 @@ if not args.skip_reasoner:
 ont_file = output_dir / "panres_ontology.owl"
 onto.save(file=str(ont_file), format="rdfxml")
 logger.info(f"Saved ontology to file: {ont_file}.")
-export_panres2_tables(onto, str(output_dir))
+export_tables(onto, str(output_dir))
 logger.info(f"Saved PanGenes.tsv, PanProteins.tsv and PanStructures.tsv to {output_dir}.")

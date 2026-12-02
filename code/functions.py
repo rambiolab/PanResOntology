@@ -463,7 +463,7 @@ def original_name_to_pan(onto, gene_name):
         return None
     return pan_instance[0]
 
-# Export PanRes2 tables
+# Export PanRes tables
 def save_list(lst):
     """Labels of a property, each once and sorted (a label can be added by several database records)."""
     return "|".join(sorted({x.name for x in lst})) if lst else ""
@@ -480,7 +480,7 @@ def get_resistance_category(gene):
                 types.add(anc)   # ← return CLASS object, not string
     return list(types)
 
-def export_panres2_tables(onto, outdir="."):
+def export_tables(onto, outdir="."):
     # map PanProtein to PanGene (inverse of translates_to)
     protein_to_gene = {
         p.name: g.name
@@ -576,4 +576,4 @@ def export_panres2_tables(onto, outdir="."):
         index=False
     )
 
-    print("PanRes2 tables created.")
+    print("PanRes tables created.")
