@@ -56,7 +56,7 @@ def add_metalres_annotations(onto: Ontology, logger, db_name: str = 'MetalRes'):
                         failed_class_matches[metal].append(f"{gene.name} ({og.name})")
             # log if no metal could be found in the fasta header
             else:
-                failed_type_matches[metal].append(f"{gene.name} ({og.name})")
+                failed_type_matches[fasta_header].append(f"{gene.name} ({og.name})")
         
         # Add accession to the gene instances
         accession = og.name.split('_')[-1]
